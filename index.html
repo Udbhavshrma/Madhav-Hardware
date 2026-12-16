@@ -1,0 +1,3600 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MADHAV HARDWARE | OEM Manufacturer • Supplier</title>
+  <meta name="description" content="Madhav Hardware — Industrial Hardware Manufacturing, Casting Components, Sheet Metal Components, and Architectural & Engineering Hardware Solutions." />
+
+  <!-- Google Fonts: Montserrat (Editorial Geometric Headings) & Poppins (Clean Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Brand Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              bg: '#F7F6F2',        /* Warm Off-White Primary Background */
+              secondary: '#EFEFEC', /* Light Grey Secondary Background */
+              charcoal: '#202020',  /* Primary Text Charcoal Black */
+              muted: '#777777',     /* Secondary Text Muted Grey */
+              gold: '#B99145',      /* Premium Muted Gold Accent */
+              goldHover: '#9E7934', /* Deeper Gold Hover */
+              dark: '#222222',      /* Deep Charcoal Dark Sections */
+              border: '#DDDDD7'     /* Soft Grey Hairline Borders */
+            }
+          },
+          fontFamily: {
+            heading: ['Montserrat', 'sans-serif'],
+            body: ['Poppins', 'sans-serif']
+          },
+          letterSpacing: {
+            widestPlus: '0.22em'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* ==========================================================================
+       MADHAV HARDWARE — CUSTOM EDITORIAL STYLES & DESIGN TOKENS
+       ========================================================================== */
+    :root {
+      --bg-primary: #F7F6F2;
+      --bg-secondary: #EFEFEC;
+      --text-primary: #202020;
+      --text-secondary: #777777;
+      --accent-gold: #B99145;
+      --bg-dark: #222222;
+      --border-soft: #DDDDD7;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: 'Poppins', sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, h5, h6, .font-heading {
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    /* Subtle Architectural Grid Lines */
+    .hairline-border {
+      border-color: #DDDDD7;
+    }
+
+    /* Sticky Header Transition States */
+    .site-header {
+      transition: background-color 0.35s ease, border-color 0.35s ease, padding 0.3s ease, box-shadow 0.35s ease;
+    }
+
+    .site-header.header-transparent {
+      background-color: rgba(34, 34, 34, 0.72);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    
+
+    .site-header.header-transparent .nav-link-item {
+      color: #F7F6F2;
+    }
+
+    .site-header.header-transparent .nav-link-item:hover,
+    .site-header.header-transparent .nav-link-item.active {
+      color: #B99145;
+    }
+
+    .site-header.header-solid {
+      background-color: rgba(247, 246, 242, 0.97);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid #DDDDD7;
+      box-shadow: 0 4px 24px rgba(32, 32, 32, 0.04);
+    }
+
+    .site-header.header-solid .nav-link-item {
+      color: #202020;
+    }
+
+    .site-header.header-solid .nav-link-item:hover,
+    .site-header.header-solid .nav-link-item.active {
+      color: #B99145;
+    }
+
+    /* Standalone Transparent Official Madhav Hardware Logo */
+    .official-logo-wrap {
+      background: transparent;
+      display: inline-flex;
+      align-items: center;
+      justify-content: flex-start;
+      flex-shrink: 0;
+    }
+
+    .official-logo-img {
+      display: block;
+      width: auto;
+      object-fit: contain;
+      object-position: left center;
+      background: transparent;
+      transition: height 0.3s ease, transform 0.3s ease;
+    }
+
+    /* Header Logo Sizing (Mobile, Desktop, and Scrolled State) */
+    .header-logo-img {
+      height: 64px;
+      max-width: 260px;
+    }
+
+    @media (min-width: 1024px) {
+      .header-logo-img {
+        height: 82px;
+        max-width: 290px;
+      }
+
+      .site-header.is-scrolled .header-logo-img {
+        height: 66px;
+      }
+    }
+
+    /* Footer Standalone Logo Sizing */
+    .footer-logo-img {
+      height: 105px;
+      width: auto;
+      max-width: 310px;
+    }
+
+    /* ========================================================================
+       HOMEPAGE HERO LOGO & SILHOUETTE-CLAMPED METALLIC SHINE CANVAS
+       ======================================================================== */
+    .hero-logo-stage {
+      display: inline-flex;
+      align-items: center;
+      justify-content: flex-start;
+      margin-bottom: 20px;
+      background: transparent;
+    }
+
+    #hero-logo-canvas {
+      display: block;
+      height: 150px;
+      width: auto;
+      max-width: 92vw;
+      background: transparent;
+      filter: drop-shadow(0 1px 0 rgba(247, 246, 242, 0.28)) drop-shadow(0 12px 28px rgba(0, 0, 0, 0.6));
+    }
+
+    @media (min-width: 640px) {
+      #hero-logo-canvas {
+        height: 185px;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      #hero-logo-canvas {
+        height: 215px;
+      }
+    }
+
+    /* Homepage hero: softly blurred, full-bleed video behind all content */
+    .hero-background-video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      opacity: 0.88;
+      filter: blur(1px);
+      transform: scale(1.02);
+      pointer-events: none;
+    }
+
+    @media (max-width: 640px) {
+      .hero-background-video {
+        filter: blur(1px);
+        opacity: 0.78;
+      }
+    }
+
+    /* 3-Column Architectural Header Grid */
+    .header-grid-shell {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 0 20px;
+      height: 84px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: height 0.3s ease;
+    }
+
+    @media (min-width: 1024px) {
+      .header-grid-shell {
+        height: 104px;
+      }
+
+      .site-header.is-scrolled .header-grid-shell {
+        height: 84px;
+      }
+    }
+
+    @media (min-width: 1280px) {
+      .header-grid-shell {
+        padding: 0 36px;
+        display: grid;
+        grid-template-columns: auto 1fr auto;
+        align-items: center;
+        column-gap: 24px;
+      }
+    }
+
+    /* Active Navigation Underline Indicator */
+    .nav-link-item {
+      position: relative;
+      transition: color 0.25s ease;
+      white-space: nowrap;
+    }
+
+    .nav-link-item::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+      width: 0%;
+      height: 1.5px;
+      background-color: #B99145;
+      transition: width 0.3s ease;
+    }
+
+    .nav-link-item:hover::after,
+    .nav-link-item.active::after {
+      width: 100%;
+    }
+
+    /* Editorial Image Zoom Hover */
+    .img-zoom-wrap {
+      overflow: hidden;
+    }
+
+    .img-zoom-wrap img {
+      transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .group:hover .img-zoom-wrap img,
+    .img-zoom-wrap:hover img {
+      transform: scale(1.05);
+    }
+
+    /* Scroll-Triggered Reveal Animations */
+    .reveal-up {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal-up.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* View Transition Fade */
+    .view-fade-in {
+      animation: viewFadeIn 0.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes viewFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F7F6F2;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C7C5BD;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #B99145;
+    }
+
+    /* Gallery — photo-first editorial layout */
+    .gallery-showcase { background: #F7F6F2; min-height: 70vh; }
+    .gallery-kicker { display:block; color:#B99145; font:700 10px/1.4 sans-serif; letter-spacing:.26em; text-transform:uppercase; margin-bottom:12px; }
+    .gallery-title { color:#20201E; font:800 clamp(38px,5vw,62px)/1.02 sans-serif; letter-spacing:-.045em; text-transform:uppercase; }
+    .gallery-title span { color:#B99145; }
+    .gallery-heading-rule { height:1px; flex:1; max-width:520px; margin:0 0 13px 32px; background:linear-gradient(90deg,rgba(185,145,69,.8),rgba(185,145,69,0)); }
+    .gallery-editorial-grid { display:grid; grid-template-columns:1fr; gap:34px 28px; }
+    @media (min-width:640px) { .gallery-editorial-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:42px 26px; } }
+    @media (min-width:1024px) { .gallery-editorial-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:48px 28px; } }
+    .gallery-editorial-card { min-width:0; }
+    .gallery-photo-button { display:block; width:100%; text-align:left; overflow:hidden; background:#191919; }
+    .gallery-photo-wrap { position:relative; overflow:hidden; aspect-ratio: 1.42 / 1; background:#222; }
+    .gallery-photo-wrap img { display:block; width:100%; height:100%; object-fit:cover; transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .5s ease; }
+    .gallery-editorial-card:hover .gallery-photo-wrap img { transform:scale(1.045); filter:brightness(.82); }
+    .gallery-photo-wrap:after { content:''; position:absolute; inset:0; border:1px solid rgba(255,255,255,.10); pointer-events:none; }
+    .gallery-view-mark { position:absolute; right:18px; bottom:18px; width:42px; height:42px; display:grid; place-items:center; border:1px solid rgba(255,255,255,.65); color:#fff; font-size:22px; opacity:0; transform:translateY(6px); transition:all .35s ease; }
+    .gallery-editorial-card:hover .gallery-view-mark { opacity:1; transform:translateY(0); }
+    .gallery-photo-index { position:absolute; left:16px; top:16px; color:#fff; font:700 10px/1 sans-serif; letter-spacing:.16em; padding:9px 10px; background:rgba(22,22,22,.72); border-left:2px solid #B99145; }
+    .gallery-card-copy { padding:17px 2px 0; border-top:1px solid #D9D5CA; margin-top:14px; }
+    .gallery-card-copy h2 { color:#242321; font:700 16px/1.35 sans-serif; letter-spacing:-.015em; }
+    .gallery-card-copy p { color:#77736A; font:400 12px/1.7 sans-serif; margin-top:7px; max-width:38em; }
+    @media (prefers-reduced-motion: reduce) { .gallery-photo-wrap img,.gallery-view-mark { transition:none; } }
+  
+
+    /* Header logo colours are adjusted selectively in the canvas routine:
+       only the white left half of the M and the MADHAV word turn black.
+       Gold parts (right half of M and HARDWARE) retain their original colour. */
+    #site-header .header-logo-img {
+      filter: none !important;
+      opacity: 1 !important;
+    }
+
+
+    /* ==========================================================================
+       RESPONSIVE + PERFORMANCE LAYER
+       Keeps the existing visual identity while improving small-screen layouts.
+       ========================================================================== */
+    html { scroll-padding-top: 88px; }
+    body { min-width: 320px; }
+    img, video, canvas, svg { max-width: 100%; }
+    img { height: auto; }
+    button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
+    button, a { touch-action: manipulation; }
+    .header-grid-shell { width: 100%; }
+    #app-root, #app-root > section, #app-root section { min-width: 0; }
+    #app-root img { max-width: 100%; }
+    #app-root [class*="grid"] > *, #app-root [class*="flex"] > * { min-width: 0; }
+    #app-root p, #app-root h1, #app-root h2, #app-root h3,
+    #app-root h4, #app-root a, footer p, footer a, footer span {
+      overflow-wrap: anywhere;
+    }
+    #mobile-menu-drawer {
+      max-height: calc(100svh - 72px);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      -webkit-overflow-scrolling: touch;
+    }
+    .hero-section { min-height: min(92vh, 900px); min-height: min(92svh, 900px); }
+    .hero-background-video { will-change: auto; }
+    .img-zoom-wrap img, .gallery-photo-wrap img { backface-visibility: hidden; }
+    input, select, textarea { max-width: 100%; }
+    #lightbox-modal { padding: max(12px, env(safe-area-inset-top)) 12px max(12px, env(safe-area-inset-bottom)); }
+    #lightbox-modal img { max-width: 100%; max-height: 72svh; }
+    #back-to-top { bottom: max(16px, env(safe-area-inset-bottom)); right: max(16px, env(safe-area-inset-right)); }
+
+    @media (max-width: 1279px) {
+      .header-grid-shell { height: 76px; padding-inline: clamp(14px, 3vw, 28px); }
+      .header-logo-img { height: 58px; max-width: min(220px, 42vw); }
+    }
+    @media (max-width: 767px) {
+      html { scroll-padding-top: 76px; }
+      .header-grid-shell { height: 70px; padding-inline: 14px; gap: 10px; }
+      .header-logo-img { height: 52px; max-width: min(190px, 48vw); }
+      .official-logo-wrap { min-width: 0; }
+      #mobile-menu-btn { min-width: 44px; min-height: 44px; padding: 9px; }
+      #mobile-menu-drawer > div { padding: 18px 18px 24px; }
+      .hero-section {
+        min-height: auto;
+        padding-top: 100px;
+        padding-bottom: 58px;
+      }
+      .hero-section > div.relative { padding-top: 28px; padding-bottom: 28px; }
+      #hero-logo-canvas { height: clamp(88px, 25vw, 132px); max-width: 88vw; }
+      .hero-logo-stage { margin-bottom: 12px; }
+      .hero-background-video { display: none; }
+      .gallery-showcase { min-height: 0; }
+      .gallery-title { font-size: clamp(32px, 9vw, 46px); }
+      .gallery-heading-rule { margin-left: 12px; }
+      .gallery-editorial-grid { gap: 26px; }
+      .gallery-photo-wrap { aspect-ratio: 1.25 / 1; }
+      .gallery-view-mark { opacity: 1; transform: none; width: 36px; height: 36px; right: 12px; bottom: 12px; }
+      footer .footer-logo-img { height: 82px; max-width: min(260px, 80vw); }
+      footer .grid { row-gap: 32px; }
+      #lightbox-prev, #lightbox-next { width: 38px; height: 38px; }
+      #lightbox-prev { left: 8px; }
+      #lightbox-next { right: 8px; }
+      #lightbox-close { top: max(10px, env(safe-area-inset-top)); right: 10px; }
+      .reveal-up { transform: translateY(14px); transition-duration: .45s; }
+    }
+    @media (max-width: 480px) {
+      .header-grid-shell { padding-inline: 10px; }
+      .header-logo-img { height: 46px; max-width: 46vw; }
+      #mobile-menu-btn svg { width: 21px; height: 21px; }
+      #app-root .px-6 { padding-left: 1rem; padding-right: 1rem; }
+      #app-root .p-6 { padding: 1rem; }
+      #app-root .py-20, #app-root .py-24 { padding-top: 3.25rem; padding-bottom: 3.25rem; }
+      #app-root h1 { font-size: clamp(2rem, 9vw, 2.8rem); line-height: 1.08; }
+      #app-root h2 { line-height: 1.15; }
+      #app-root .text-4xl { font-size: clamp(1.8rem, 8vw, 2.25rem); }
+      #app-root .text-3xl { font-size: clamp(1.55rem, 7vw, 1.9rem); }
+      #app-root .tracking-widest { letter-spacing: .12em; }
+      #app-root button, #app-root a[class*="py-3"] { min-height: 42px; }
+      #app-root .flex.items-center.gap-3 { flex-wrap: wrap; }
+      footer .grid { grid-template-columns: minmax(0, 1fr); }
+      footer [class*="lg:col-span-"] { grid-column: auto; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+      .reveal-up { opacity: 1; transform: none; }
+    }
+
+  </style>
+</head>
+<body class="bg-brand-bg text-brand-charcoal selection:bg-brand-gold selection:text-white">
+
+  <!-- ========================================================================
+       SECTION 1: STICKY NAVIGATION HEADER
+       ======================================================================== -->
+  <header id="site-header" class="site-header header-solid fixed top-0 left-0 right-0 z-50">
+    <div class="header-grid-shell">
+
+      <!-- COLUMN 1 (LEFT): STANDALONE TRANSPARENT OFFICIAL MADHAV HARDWARE LOGO -->
+      <a href="#home" data-route="home" class="official-logo-wrap group focus:outline-none" aria-label="MADHAV HARDWARE — OEM Manufacturer • Supplier">
+        <img src="logo_MH.png"
+             alt="MADHAV HARDWARE — OEM Manufacturer • Supplier"
+             onload="processLogoTransparency(this)"
+             onerror="handleLogoFallback(this)"
+             class="official-logo-img header-logo-img" />
+      </a>
+
+      <!-- COLUMN 2 (CENTER): ARCHITECTURALLY SPACED NAVIGATION LINKS -->
+      <nav class="hidden xl:flex items-center justify-center gap-[30px]" aria-label="Main Navigation">
+        <a href="#home" data-route="home" class="nav-link-item font-heading text-xs font-semibold uppercase tracking-[0.14em]">Home</a>
+        <a href="#about" data-route="about" class="nav-link-item font-heading text-xs font-semibold uppercase tracking-[0.14em]">About Us</a>
+        <a href="#products" data-route="products" class="nav-link-item font-heading text-xs font-semibold uppercase tracking-[0.14em]">Products</a>
+        <a href="#infrastructure" data-route="infrastructure" class="nav-link-item font-heading text-xs font-semibold uppercase tracking-[0.14em]">Custom R&amp;D</a>
+        <a href="#quality" data-route="quality" class="nav-link-item font-heading text-xs font-semibold uppercase tracking-[0.14em]">Quality</a>
+        <a href="#gallery" data-route="gallery" class="nav-link-item font-heading text-xs font-semibold uppercase tracking-[0.14em]">Gallery</a>
+        <a href="#contact" data-route="contact" class="nav-link-item font-heading text-xs font-semibold uppercase tracking-[0.14em]">Contact</a>
+      </nav>
+
+      <!-- COLUMN 3 (RIGHT): GOLD CTA BUTTON & MOBILE MENU TRIGGER -->
+      <div class="flex items-center justify-end gap-3 flex-shrink-0">
+        <a href="#contact" data-route="contact"
+           class="hidden sm:inline-flex items-center gap-2 whitespace-nowrap bg-brand-gold hover:bg-brand-goldHover text-white font-heading text-xs font-semibold uppercase tracking-[0.15em] px-5 py-3 transition-colors duration-300">
+          <span>Get a Quote</span>
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="square" d="M5 12h14M13 6l6 6-6 6" />
+          </svg>
+        </a>
+
+        <!-- Mobile Hamburger Button -->
+        <button id="mobile-menu-btn" type="button" aria-label="Open Menu" aria-expanded="false"
+                class="xl:hidden p-2.5 border border-brand-border bg-brand-bg text-brand-charcoal hover:border-brand-gold transition-colors">
+          <svg id="hamburger-icon" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="square" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg id="close-menu-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="square" d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- MOBILE NAVIGATION DRAWER -->
+    <div id="mobile-menu-drawer" class="hidden xl:hidden bg-brand-bg border-t border-brand-border shadow-xl">
+      <div class="max-w-7xl mx-auto px-6 py-6 flex flex-col space-y-4">
+        <div class="flex items-center pb-4 border-b border-brand-border">
+          <a href="#home" data-route="home" class="official-logo-wrap" aria-label="MADHAV HARDWARE Home">
+            <img src="logo_MH.png"
+                 alt="MADHAV HARDWARE — OEM Manufacturer • Supplier"
+                 onload="processLogoTransparency(this)"
+                 onerror="handleLogoFallback(this)"
+                 class="official-logo-img h-[54px] max-w-[220px]" />
+          </a>
+        </div>
+        <a href="#home" data-route="home" class="mobile-nav-link font-heading text-sm font-semibold uppercase tracking-[0.14em] py-2 border-b border-brand-border/60 text-brand-charcoal hover:text-brand-gold">Home</a>
+        <a href="#about" data-route="about" class="mobile-nav-link font-heading text-sm font-semibold uppercase tracking-[0.14em] py-2 border-b border-brand-border/60 text-brand-charcoal hover:text-brand-gold">About Us</a>
+        <a href="#products" data-route="products" class="mobile-nav-link font-heading text-sm font-semibold uppercase tracking-[0.14em] py-2 border-b border-brand-border/60 text-brand-charcoal hover:text-brand-gold">Products</a>
+        <a href="#infrastructure" data-route="infrastructure" class="mobile-nav-link font-heading text-sm font-semibold uppercase tracking-[0.14em] py-2 border-b border-brand-border/60 text-brand-charcoal hover:text-brand-gold">Custom R&amp;D</a>
+        <a href="#quality" data-route="quality" class="mobile-nav-link font-heading text-sm font-semibold uppercase tracking-[0.14em] py-2 border-b border-brand-border/60 text-brand-charcoal hover:text-brand-gold">Quality</a>
+        <a href="#gallery" data-route="gallery" class="mobile-nav-link font-heading text-sm font-semibold uppercase tracking-[0.14em] py-2 border-b border-brand-border/60 text-brand-charcoal hover:text-brand-gold">Gallery</a>
+        <a href="#contact" data-route="contact" class="mobile-nav-link font-heading text-sm font-semibold uppercase tracking-[0.14em] py-2 text-brand-charcoal hover:text-brand-gold">Contact</a>
+        <div class="pt-2">
+          <a href="#contact" data-route="contact" class="mobile-nav-link block text-center bg-brand-gold text-white font-heading text-xs font-semibold uppercase tracking-[0.16em] py-3.5">
+            Get a Quote
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       MAIN DYNAMIC APPLICATION CONTAINER (Renders all 10 Views cleanly)
+       ======================================================================== -->
+  <main id="app-root" class="min-h-screen"></main>
+
+  <!-- ========================================================================
+       COMPREHENSIVE CORPORATE FOOTER (Consistent across all 10 Views)
+       ======================================================================== -->
+  <footer class="bg-brand-dark text-brand-bg border-t border-white/10">
+    <!-- Top Gold Hairline Rule -->
+    <div class="h-1 w-full bg-gradient-to-r from-brand-dark via-brand-gold to-brand-dark opacity-80"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 lg:gap-8">
+
+        <!-- Column 1: Brand Identity & Introduction -->
+        <div class="lg:col-span-4 space-y-6">
+          <a href="#home" data-route="home" class="official-logo-wrap group" aria-label="MADHAV HARDWARE Home">
+            <img src="logo_MH.png"
+                 alt="MADHAV HARDWARE — OEM Manufacturer • Supplier"
+                 onload="processLogoTransparency(this)"
+                 onerror="handleLogoFallback(this)"
+                 class="official-logo-img footer-logo-img" />
+          </a>
+
+          <p class="text-sm text-neutral-300 leading-relaxed font-light">
+            Dedicated to precision manufacturing, dependable supply, and international export of cast metal components, sheet metal assemblies, and architectural &amp; industrial hardware solutions.
+          </p>
+
+          <div class="pt-2 border-t border-white/10">
+            <p class="font-heading text-xs uppercase tracking-[0.18em] text-brand-gold">
+              Precision in Every Component. Quality in Every Connection.
+            </p>
+          </div>
+
+          <!-- Social Media Links -->
+          <div class="flex items-center gap-3 pt-1">
+            <a href="#contact" data-route="contact" aria-label="Instagram" class="w-9 h-9 border border-white/15 hover:border-brand-gold flex items-center justify-center text-neutral-300 hover:text-brand-gold transition-colors">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+            </a>
+            <a href="https://wa.me/918077271963" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="w-9 h-9 border border-white/15 hover:border-brand-gold flex items-center justify-center text-neutral-300 hover:text-brand-gold transition-colors">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.78 11.78 0 0 0 12.13 0C5.6 0 .28 5.31.28 11.85c0 2.09.55 4.13 1.59 5.93L.18 24l6.37-1.67a11.84 11.84 0 0 0 5.58 1.42h.01c6.53 0 11.85-5.32 11.85-11.85 0-3.17-1.23-6.15-3.47-8.42ZM12.14 21.7h-.01a9.84 9.84 0 0 1-5.01-1.37l-.36-.21-3.78.99 1.01-3.69-.23-.38a9.8 9.8 0 0 1-1.5-5.19c0-5.43 4.43-9.85 9.87-9.85a9.8 9.8 0 0 1 6.98 2.9 9.8 9.8 0 0 1 2.88 6.98c0 5.44-4.42 9.87-9.85 9.87Zm5.41-7.39c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.78.97-.96 1.17-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.68-2.08-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.63-.93-2.23-.24-.58-.49-.5-.68-.51h-.58c-.2 0-.53.08-.81.38-.28.3-1.06 1.03-1.06 2.51s1.09 2.91 1.24 3.11c.15.2 2.14 3.27 5.18 4.58.72.31 1.28.5 1.72.64.72.23 1.38.2 1.9.12.58-.09 1.77-.72 2.02-1.43.25-.7.25-1.3.18-1.43-.08-.13-.28-.2-.58-.35Z"/></svg>
+            </a>
+            <a href="mailto:info@madhavhardware.online" aria-label="Email enquiries: info@madhavhardware.online" title="Email info@madhavhardware.online" class="w-9 h-9 border border-white/15 hover:border-brand-gold flex items-center justify-center text-neutral-300 hover:text-brand-gold transition-colors">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="1" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="lg:col-span-2 space-y-5">
+          <h4 class="font-heading text-xs font-bold uppercase tracking-[0.2em] text-white border-b border-white/10 pb-3">
+            Navigation
+          </h4>
+          <ul class="space-y-2.5 text-sm text-neutral-300">
+            <li><a href="#home" data-route="home" class="hover:text-brand-gold transition-colors">Home</a></li>
+            <li><a href="#about" data-route="about" class="hover:text-brand-gold transition-colors">About Us</a></li>
+            <li><a href="#products" data-route="products" class="hover:text-brand-gold transition-colors">Product Catalogue</a></li>
+            <li><a href="#infrastructure" data-route="infrastructure" class="hover:text-brand-gold transition-colors">Custom R&amp;D</a></li>
+            <li><a href="#quality" data-route="quality" class="hover:text-brand-gold transition-colors">Quality Assurance</a></li>
+            <li><a href="#gallery" data-route="gallery" class="hover:text-brand-gold transition-colors">Gallery</a></li>
+            <li><a href="#contact" data-route="contact" class="hover:text-brand-gold transition-colors">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Five Product Categories -->
+        <div class="lg:col-span-3 space-y-5">
+          <h4 class="font-heading text-xs font-bold uppercase tracking-[0.2em] text-white border-b border-white/10 pb-3">
+            Product Categories
+          </h4>
+          <ul class="space-y-2 text-xs sm:text-sm text-neutral-300">
+            <li><a href="#products?category=Cast%20Iron" class="hover:text-brand-gold transition-colors">Cast Iron Components</a></li>
+            <li><a href="#products?category=Malleable%20Iron" class="hover:text-brand-gold transition-colors">Malleable Iron Components</a></li>
+            <li><a href="#products?category=Stainless%20Steel" class="hover:text-brand-gold transition-colors">Stainless Steel Components</a></li>
+            <li><a href="#products?category=Aluminium" class="hover:text-brand-gold transition-colors">Aluminium Components</a></li>
+            <li><a href="#products?category=Brass" class="hover:text-brand-gold transition-colors">Brass Components</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Editable Contact Placeholders -->
+        <div class="lg:col-span-3 space-y-5">
+          <h4 class="font-heading text-xs font-bold uppercase tracking-[0.2em] text-white border-b border-white/10 pb-3">
+            Corporate &amp; Factory Office
+          </h4>
+          <ul class="space-y-4 text-sm text-neutral-300">
+            <li class="flex items-start gap-3">
+              <svg class="w-4 h-4 text-brand-gold flex-shrink-0 mt-1" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="square" d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z" />
+                <circle cx="12" cy="10" r="2.5" />
+              </svg>
+              <span>Opposite Krishna International School, Gular Road, Aligarh, Uttar Pradesh, India</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg class="w-4 h-4 text-brand-gold flex-shrink-0 mt-1" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="square" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <a href="tel:+918077271963" class="hover:text-brand-gold transition-colors">+91 8077271963</a>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg class="w-4 h-4 text-brand-gold flex-shrink-0 mt-1" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <rect x="2" y="4" width="20" height="16" stroke-linecap="square" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              <a href="mailto:info@madhavhardware.online" class="hover:text-brand-gold transition-colors">info@madhavhardware.online</a>
+            </li>
+          </ul>
+          <div class="pt-2">
+            <a href="#contact" data-route="contact" class="inline-block border border-brand-gold text-brand-gold hover:bg-brand-gold hover:text-white font-heading text-xs font-semibold uppercase tracking-[0.16em] px-5 py-2.5 transition-colors">
+              Request Export Catalogue
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Copyright Bar -->
+      <div class="mt-14 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-400">
+        <p>&copy; <span id="copyright-year"></span> MADHAV HARDWARE. All Rights Reserved.</p>
+        <p class="tracking-wider uppercase text-[11px]">OEM Manufacturer • Supplier</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       FULL-SCREEN INTERACTIVE LIGHTBOX MODAL (For Gallery & Product Views)
+       ======================================================================== -->
+  <div id="lightbox-modal" class="fixed inset-0 z-[100] hidden bg-black/95 backdrop-blur-sm flex items-center justify-center p-4 sm:p-8" role="dialog" aria-modal="true" aria-label="Image Lightbox">
+    <button id="lightbox-close" type="button" aria-label="Close Lightbox"
+            class="absolute top-5 right-5 z-20 w-11 h-11 border border-white/25 text-white hover:border-brand-gold hover:text-brand-gold flex items-center justify-center transition-colors">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="square" d="M6 6l12 12M18 6L6 18" />
+      </svg>
+    </button>
+
+    <button id="lightbox-prev" type="button" aria-label="Previous Image"
+            class="absolute left-3 sm:left-6 z-20 w-11 h-11 border border-white/25 text-white hover:border-brand-gold hover:text-brand-gold flex items-center justify-center transition-colors bg-black/40">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="square" d="M15 19l-7-7 7-7" />
+      </svg>
+    </button>
+
+    <div class="max-w-5xl w-full flex flex-col items-center">
+      <div class="relative border border-white/15 bg-brand-dark overflow-hidden">
+        <img id="lightbox-img" src="" alt="" class="max-h-[75vh] w-auto object-contain mx-auto" />
+      </div>
+      <div class="w-full flex flex-col sm:flex-row sm:items-center justify-between gap-2 mt-4 text-left">
+        <div>
+          <span id="lightbox-category" class="font-heading text-[11px] uppercase tracking-[0.2em] text-brand-gold block"></span>
+          <h3 id="lightbox-title" class="font-heading text-base sm:text-lg font-semibold text-white mt-0.5"></h3>
+        </div>
+        <span id="lightbox-counter" class="font-heading text-xs tracking-widest text-neutral-400"></span>
+      </div>
+    </div>
+
+    <button id="lightbox-next" type="button" aria-label="Next Image"
+            class="absolute right-3 sm:right-6 z-20 w-11 h-11 border border-white/25 text-white hover:border-brand-gold hover:text-brand-gold flex items-center justify-center transition-colors bg-black/40">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="square" d="M9 5l7 7-7 7" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- ========================================================================
+       BACK-TO-TOP BUTTON
+       ======================================================================== -->
+  <button id="back-to-top" type="button" aria-label="Back to Top"
+          class="fixed bottom-6 right-6 z-40 w-11 h-11 bg-brand-dark border border-brand-gold text-brand-gold hover:bg-brand-gold hover:text-white shadow-lg flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300">
+    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+      <path stroke-linecap="square" d="M5 15l7-7 7 7" />
+    </svg>
+  </button>
+
+  <!-- ========================================================================
+       MODULAR DATA & APPLICATION ARCHITECTURE (JavaScript)
+       ======================================================================== -->
+  <script>
+    /**
+     * ========================================================================
+     * 0. LOGO FALLBACK, CHROMA-KEY TRANSPARENCY & HERO SUB-HEADLINE CROPPER
+     *    - Header, Mobile Drawer & Footer: Keep complete, uncropped transparent logo
+     *    - Homepage Hero (#hero-logo-canvas): Crops bottom ~20.5% to strip embedded
+     *      "OEM Manufacturer • Supplier" and renders silhouette-clipped shine
+     * ========================================================================
+     */
+    const LOGO_CANDIDATES = ['logo_MH.png', 'logo_MH.jpg', 'logo.jpg', 'logo_MH.jpeg', 'logo_MH.webp', 'logo.png'];
+    let cachedCleanHeroLogoCanvas = null;
+    let cachedCleanHeroLogoPromise = null;
+    let heroLogoAnimFrameId = null;
+
+    function buildTransparentLogoCanvas(imgEl, { cropSubheadline = false } = {}) {
+      const w = imgEl.naturalWidth;
+      const h = imgEl.naturalHeight;
+      if (!w || !h) return null;
+
+      // Crop vertically to top 79.5% ONLY when requested (used exclusively for Hero canvas)
+      const targetHeight = cropSubheadline ? Math.max(1, Math.round(h * 0.795)) : h;
+
+      const workCanvas = document.createElement('canvas');
+      workCanvas.width = w;
+      workCanvas.height = targetHeight;
+      const ctx = workCanvas.getContext('2d', { willReadFrequently: true });
+      if (!ctx) return null;
+
+      ctx.drawImage(imgEl, 0, 0, w, targetHeight, 0, 0, w, targetHeight);
+      const imageData = ctx.getImageData(0, 0, w, targetHeight);
+      const data = imageData.data;
+
+      // Detect if image already has native alpha transparency
+      let hasNativeAlpha = false;
+      for (let i = 3; i < data.length; i += 16) {
+        if (data[i] < 250) {
+          hasNativeAlpha = true;
+          break;
+        }
+      }
+
+      if (!hasNativeAlpha) {
+        // Strip pure/near-black background pixels with smooth anti-aliased edge feathering
+        const lowThreshold = 28;
+        const featherRange = 22;
+
+        for (let i = 0; i < data.length; i += 4) {
+          const r = data[i];
+          const g = data[i + 1];
+          const b = data[i + 2];
+          const maxChannel = Math.max(r, g, b);
+
+          if (r < lowThreshold && g < lowThreshold && b < lowThreshold) {
+            data[i + 3] = 0;
+          } else if (maxChannel < lowThreshold + featherRange) {
+            const ratio = (maxChannel - lowThreshold) / featherRange;
+            data[i + 3] = Math.round(Math.min(1, Math.max(0, ratio)) * 255);
+          }
+        }
+        ctx.putImageData(imageData, 0, 0);
+      }
+
+      // Auto-trim empty outer transparent margins
+      let minX = w, minY = targetHeight, maxX = -1, maxY = -1;
+      for (let y = 0; y < targetHeight; y++) {
+        for (let x = 0; x < w; x++) {
+          const alpha = data[(y * w + x) * 4 + 3];
+          if (alpha > 12) {
+            if (x < minX) minX = x;
+            if (x > maxX) maxX = x;
+            if (y < minY) minY = y;
+            if (y > maxY) maxY = y;
+          }
+        }
+      }
+
+      if (maxX >= minX && maxY >= minY) {
+        const pad = 4;
+        const sx = Math.max(0, minX - pad);
+        const sy = Math.max(0, minY - pad);
+        const sw = Math.min(w - sx, maxX - minX + 1 + pad * 2);
+        const sh = Math.min(targetHeight - sy, maxY - minY + 1 + pad * 2);
+
+        const trimmedCanvas = document.createElement('canvas');
+        trimmedCanvas.width = sw;
+        trimmedCanvas.height = sh;
+        const tCtx = trimmedCanvas.getContext('2d');
+        if (tCtx) {
+          tCtx.drawImage(workCanvas, sx, sy, sw, sh, 0, 0, sw, sh);
+          return trimmedCanvas;
+        }
+      }
+
+      return workCanvas;
+    }
+
+    function loadCleanHeroLogoCanvas() {
+      if (cachedCleanHeroLogoCanvas) {
+        return Promise.resolve(cachedCleanHeroLogoCanvas);
+      }
+      if (cachedCleanHeroLogoPromise) {
+        return cachedCleanHeroLogoPromise;
+      }
+
+      cachedCleanHeroLogoPromise = new Promise(resolve => {
+        let index = 0;
+
+        function tryNextCandidate() {
+          if (index >= LOGO_CANDIDATES.length) {
+            resolve(null);
+            return;
+          }
+          const src = LOGO_CANDIDATES[index++];
+          const loader = new Image();
+          loader.onload = () => {
+            try {
+              const clean = buildTransparentLogoCanvas(loader, { cropSubheadline: true });
+              if (clean) {
+                cachedCleanHeroLogoCanvas = clean;
+                resolve(clean);
+              } else {
+                tryNextCandidate();
+              }
+            } catch (e) {
+              tryNextCandidate();
+            }
+          };
+          loader.onerror = () => {
+            tryNextCandidate();
+          };
+          loader.src = src;
+        }
+
+        tryNextCandidate();
+      });
+
+      return cachedCleanHeroLogoPromise;
+    }
+
+    function handleLogoFallback(imgEl) {
+      const candidates = ['logo_MH.jpg', 'logo.jpg', 'logo_MH.jpeg', 'logo_MH.webp', 'logo.png'];
+      const attempt = parseInt(imgEl.dataset.fallbackStep || '0', 10);
+      if (attempt < candidates.length) {
+        imgEl.dataset.fallbackStep = String(attempt + 1);
+        imgEl.src = candidates[attempt];
+      } else {
+        imgEl.onerror = null;
+        imgEl.onload = null;
+        imgEl.src = 'https://placehold.co/320x120/transparent/B99145?text=MADHAV+HARDWARE';
+      }
+    }
+
+    /**
+     * Multi-Extension Local Asset Loader for Founder Portrait (DSC00686_1)
+     * Tries DSC00686_1.jpg -> .JPG -> .jpeg -> .png -> .webp before showing
+     * an editorial architectural placeholder frame.
+     */
+    function handleOwnerPhotoFallback(imgEl) {
+      const candidates = [
+        'DSC00686_1.JPG',
+        'DSC00686_1.jpeg',
+        'DSC00686_1.png',
+        'DSC00686_1.webp'
+      ];
+      const attempt = parseInt(imgEl.dataset.fallbackStep || '0', 10);
+      if (attempt < candidates.length) {
+        imgEl.dataset.fallbackStep = String(attempt + 1);
+        imgEl.src = candidates[attempt];
+      } else {
+        imgEl.onerror = null;
+        imgEl.src = 'https://placehold.co/800x1000/222222/B99145?text=ADITYA+SHARMA%0A(DSC00686_1)';
+      }
+    }
+
+    // Preserves the COMPLETE uncropped logo (with embedded sub-headline) for Header, Drawer & Footer
+    function processLogoTransparency(imgEl) {
+      if (!imgEl || imgEl.dataset.processed === 'true') return;
+      if (!imgEl.complete || imgEl.naturalWidth === 0) return;
+
+      try {
+        const offscreen = buildTransparentLogoCanvas(imgEl, { cropSubheadline: false });
+        if (!offscreen) return;
+        imgEl.dataset.processed = 'true';
+        imgEl.dataset.originalTransparentSrc = offscreen.toDataURL('image/png');
+        imgEl.src = imgEl.dataset.originalTransparentSrc;
+
+        // The scroll handler may run before this logo has finished processing.
+        // Re-apply the correct light/dark logo variant as soon as the clean
+        // transparent source is available, based on the header's current state.
+        if (typeof updateHeaderAppearance === 'function') {
+          requestAnimationFrame(() => updateHeaderAppearance());
+        }
+      } catch (err) {
+        imgEl.dataset.processed = 'true';
+      }
+    }
+    function updateHeaderLogoColor(makeWhiteBlack) {
+      const logo = document.querySelector('#site-header .header-logo-img');
+      if (!logo) return;
+
+      const originalSrc = logo.dataset.originalTransparentSrc;
+      if (!originalSrc) return;
+
+      const variant = makeWhiteBlack ? 'selective-dark' : 'original';
+      if (logo.dataset.logoVariant === variant) return;
+      logo.dataset.logoVariant = variant;
+
+      if (!makeWhiteBlack) {
+        logo.src = originalSrc;
+        return;
+      }
+
+      const img = new Image();
+      img.onload = () => {
+        // Do not let a delayed render overwrite a newer scroll state.
+        if (logo.dataset.logoVariant !== 'selective-dark') return;
+
+        const canvas = document.createElement('canvas');
+        canvas.width = img.naturalWidth;
+        canvas.height = img.naturalHeight;
+        const ctx = canvas.getContext('2d', { willReadFrequently: true });
+        if (!ctx) return;
+        ctx.drawImage(img, 0, 0);
+
+        const imageData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+        const pixels = imageData.data;
+        const w = canvas.width;
+        const h = canvas.height;
+
+        for (let y = 0; y < h; y++) {
+          const yn = y / h;
+          for (let x = 0; x < w; x++) {
+            const xn = x / w;
+            const i = (y * w + x) * 4;
+            if (pixels[i + 3] < 8) continue;
+
+            const r = pixels[i];
+            const g = pixels[i + 1];
+            const b = pixels[i + 2];
+
+            // 1) Turn ONLY the white left half of the M emblem black.
+            // Keep the emblem's right-hand gold half untouched.
+            const inLeftMRegion = xn < 0.53 && yn < 0.52;
+            const isWhite = r > 190 && g > 190 && b > 190 &&
+                            Math.max(r, g, b) - Math.min(r, g, b) < 42;
+            if (inLeftMRegion && isWhite) {
+              pixels[i] = pixels[i + 1] = pixels[i + 2] = 20;
+              continue;
+            }
+
+            // 2) Turn the ENTIRE MADHAV wordmark black.
+            // Recolour every visible pixel in the precise MADHAV text band,
+            // including anti-aliased edge pixels. The band ends above HARDWARE,
+            // so the gold HARDWARE lettering and gold right half of the M stay intact.
+            // Coordinates are relative to the auto-trimmed transparent logo canvas.
+            // The complete MADHAV wordmark occupies this full vertical band.
+            const inMadhavWordBand = yn >= 0.575 && yn <= 0.79 &&
+                                      xn >= 0.005 && xn <= 0.995;
+            if (inMadhavWordBand) {
+              pixels[i] = pixels[i + 1] = pixels[i + 2] = 20;
+            }
+          }
+        }
+
+        ctx.putImageData(imageData, 0, 0);
+        if (logo.dataset.logoVariant === 'selective-dark') {
+          logo.src = canvas.toDataURL('image/png');
+        }
+      };
+      img.src = originalSrc;
+    }
+
+    /**
+     * Silhouette-Clamped Metallic Shine Renderer on #hero-logo-canvas
+     * Uses globalCompositeOperation = 'source-atop' so the diagonal warm-ivory
+     * and muted-gold (#B99145) shimmer paints ONLY onto non-transparent logo pixels.
+     */
+    function startHeroLogoShineLoop() {
+      if (heroLogoAnimFrameId) {
+        cancelAnimationFrame(heroLogoAnimFrameId);
+        heroLogoAnimFrameId = null;
+      }
+
+      const canvas = document.getElementById('hero-logo-canvas');
+      if (!canvas) return;
+
+      loadCleanHeroLogoCanvas().then(cleanLogo => {
+        const targetCanvas = document.getElementById('hero-logo-canvas');
+        if (!targetCanvas || !cleanLogo) return;
+
+        targetCanvas.width = cleanLogo.width;
+        targetCanvas.height = cleanLogo.height;
+        const ctx = targetCanvas.getContext('2d');
+        if (!ctx) return;
+
+        const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const cycleDuration = 7600; // 7.6s slow, refined cycle
+        const sweepDuration = 4200; // 4.2s active diagonal pass, 3.4s calm pause
+        let startTime = null;
+        let lastPaint = 0;
+        const frameInterval = 1000 / 30;
+
+        function renderFrame(timestamp) {
+          if (document.hidden) {
+            heroLogoAnimFrameId = null;
+            return;
+          }
+          if (timestamp - lastPaint < frameInterval) {
+            heroLogoAnimFrameId = requestAnimationFrame(renderFrame);
+            return;
+          }
+          lastPaint = timestamp;
+          if (!document.body.contains(targetCanvas)) {
+            heroLogoAnimFrameId = null;
+            return;
+          }
+
+          if (!startTime) startTime = timestamp;
+          const elapsed = (timestamp - startTime) % cycleDuration;
+
+          const cw = targetCanvas.width;
+          const ch = targetCanvas.height;
+
+          ctx.clearRect(0, 0, cw, ch);
+          ctx.globalCompositeOperation = 'source-over';
+          ctx.drawImage(cleanLogo, 0, 0, cw, ch);
+
+          if (!prefersReducedMotion && elapsed <= sweepDuration) {
+            // Smooth ease-in-out progression across the logo silhouette
+            const rawT = elapsed / sweepDuration;
+            const easedT = rawT < 0.5
+              ? 2 * rawT * rawT
+              : 1 - Math.pow(-2 * rawT + 2, 2) / 2;
+
+            const bandHalfWidth = cw * 0.24;
+            const slantOffset = ch * 0.34;
+            const startX = -bandHalfWidth - slantOffset;
+            const endX = cw + bandHalfWidth + slantOffset;
+            const centerX = startX + (endX - startX) * easedT;
+
+            // Clamp shine exclusively to the existing opaque logo pixels
+            ctx.globalCompositeOperation = 'source-atop';
+            const grad = ctx.createLinearGradient(
+              centerX - bandHalfWidth,
+              0,
+              centerX + bandHalfWidth + slantOffset,
+              ch
+            );
+            grad.addColorStop(0, 'rgba(255, 253, 247, 0)');
+            grad.addColorStop(0.32, 'rgba(185, 145, 69, 0.22)');
+            grad.addColorStop(0.50, 'rgba(255, 253, 247, 0.68)');
+            grad.addColorStop(0.68, 'rgba(228, 195, 126, 0.24)');
+            grad.addColorStop(1, 'rgba(255, 253, 247, 0)');
+
+            ctx.fillStyle = grad;
+            ctx.fillRect(0, 0, cw, ch);
+            ctx.globalCompositeOperation = 'source-over';
+          }
+
+          if (!prefersReducedMotion) {
+            heroLogoAnimFrameId = requestAnimationFrame(renderFrame);
+          }
+        }
+
+        heroLogoAnimFrameId = requestAnimationFrame(renderFrame);
+      });
+    }
+
+    /**
+     * ========================================================================
+     * 1. CURATED INDUSTRIAL PHOTOGRAPHY ASSETS (Cohesive Neutral & Metallic Tone)
+     *    Structured so local factory/product assets can replace URLs cleanly.
+     * ========================================================================
+     */
+    const ASSETS = {
+      heroMachining: 'https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=1920&q=85',
+      foundryPouring: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1400&q=80',
+      cncPrecision: 'https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?auto=format&fit=crop&w=1400&q=80',
+      metalComponents: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1400&q=80',
+      steelSparks: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1400&q=80',
+      brassMachined: 'https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=1400&q=80',
+      aluminiumParts: 'https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=1400&q=80',
+      architecturalDoor: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1400&q=80',
+      furnitureFittings: 'https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=1400&q=80',
+      qualityInspection: 'https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?auto=format&fit=crop&w=1400&q=80',
+      qualityCollage: 'assets/embedded-01.webp',
+      factoryTeam: 'assets/embedded-02.webp',
+      grindingWorkshop: 'assets/embedded-03.webp',
+      factoryFloorWide: 'assets/embedded-04.webp',
+      qualityControl: 'assets/embedded-05.webp',
+      metalFinishing: 'assets/embedded-06.webp',
+      componentInspection: 'assets/embedded-07.webp',
+      sheetMetal: 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1400&q=80',
+      fallback: 'https://placehold.co/800x600/222222/B99145?text=MADHAV+HARDWARE'
+    };
+
+    /**
+     * ========================================================================
+     * 2. PRODUCT CATEGORIES DATA (All 9 Requested Categories)
+     * ========================================================================
+     */
+    const PRODUCT_CATEGORIES = [
+      {
+        id: 'cast-iron',
+        name: 'Cast Iron Components',
+        filterKey: 'Cast Iron',
+        shortDesc: 'Robust cast iron housings, flanges, brackets, and precision cast components engineered for strength, stability, and dependable performance in demanding industrial applications.',
+        image: ASSETS.foundryPouring
+      },
+      {
+        id: 'malleable-iron',
+        name: 'Malleable Iron Components',
+        filterKey: 'Malleable Iron',
+        shortDesc: 'Tough, heat-treated malleable iron fittings, clamps, and connection hardware developed to deliver reliable strength and impact resistance across industrial installations.',
+        image: 'assets/embedded-08.webp'
+      },
+      {
+        id: 'stainless-steel',
+        name: 'Stainless Steel Components',
+        filterKey: 'Stainless Steel',
+        shortDesc: 'Corrosion-resistant stainless steel components, precision-machined fittings, and durable hardware designed for demanding architectural, marine, and industrial environments.',
+        image: ASSETS.steelSparks
+      },
+      {
+        id: 'aluminium',
+        name: 'Aluminium Components',
+        filterKey: 'Aluminium',
+        shortDesc: 'Lightweight aluminium cast and machined components, brackets, and fittings designed to balance strength, accuracy, and corrosion resistance.',
+        image: 'assets/embedded-09.webp'
+      },
+      {
+        id: 'brass',
+        name: 'Brass Components',
+        filterKey: 'Brass',
+        shortDesc: 'Precision-crafted brass inserts, turned fittings, connectors, and architectural hardware valued for dimensional accuracy, machinability, and reliable service.',
+        image: 'assets/embedded-10.webp'
+      }
+    ];
+
+    /**
+     * ========================================================================
+     * 3. EXPANDABLE PRODUCTS CATALOGUE DATA
+     *    Includes editable specification placeholders where real data is pending.
+     * ========================================================================
+     */
+    const PRODUCTS = [
+      {
+        id: 'ci-flange-housing',
+        name: 'Heavy-Duty Cast Iron Bearing Housing',
+        category: 'Cast Iron',
+        material: 'Grey Cast Iron (Editable Grade Placeholder)',
+        featured: true,
+        shortDesc: 'Precision-bored cast iron pillow block and flange housing designed for industrial power transmission assemblies.',
+        fullDesc: 'Engineered to absorb mechanical vibration and maintain dimensional stability under continuous compressive loads. Supplied with machined mounting faces and protective surface coating.',
+        images: [
+          'assets/cast-iron-hook-black.jpeg',
+          'assets/cast-iron-hook-double.jpeg'
+        ],
+        specs: [
+          { label: 'Material Grade', value: '[Editable Specification — e.g., FG 200 / FG 260]' },
+          { label: 'Manufacturing Process', value: 'Sand Casting & CNC Finish Machining' },
+          { label: 'Surface Finish', value: '[Editable Specification — Shot Blasted / Primer Coated]' },
+          { label: 'Dimensional Tolerance', value: '[Editable Specification — As per Client Drawing]' },
+          { label: 'Packaging Standard', value: 'Export-Grade Corrugated / Wooden Crates' }
+        ],
+        applications: ['Industrial Machinery', 'Conveyor Systems', 'Agricultural Equipment', 'Power Transmission Units']
+      },
+      {
+        id: 'mi-structural-clamp',
+        name: 'Malleable Iron Structural Pipe Clamp',
+        category: 'Malleable Iron',
+        material: 'Malleable Cast Iron (Editable Grade)',
+        featured: true,
+        shortDesc: 'High-toughness malleable iron clamping joints and fittings offering reliable mechanical grip without brittle fracture.',
+        fullDesc: 'Produced through controlled annealing cycles to achieve high ductility and shock resistance. Ideal for modular industrial structures, railings, and scaffolding frameworks.',
+        images: [
+          'assets/embedded-08.webp',
+          'assets/embedded-17.webp'
+        ],
+        specs: [
+          { label: 'Material Grade', value: '[Editable Specification — Blackheart / Whiteheart Malleable Iron]' },
+          { label: 'Thread Standard', value: '[Editable Specification — BSP / NPT / Metric]' },
+          { label: 'Corrosion Protection', value: '[Editable Specification — Hot-Dip Galvanized / Electro-Plated]' },
+          { label: 'Size Range', value: '[Editable Specification — Custom Sizes Available]' }
+        ],
+        applications: ['Construction Scaffolding', 'Industrial Piping', 'Safety Guardrails', 'Structural Frameworks']
+      },
+      {
+        id: 'sg-ductile-bracket',
+        name: 'SG Iron High-Load Suspension Bracket',
+        category: 'SG Iron',
+        material: 'Spheroidal Graphite (Ductile) Iron',
+        featured: true,
+        shortDesc: 'High-tensile ductile iron structural bracket engineered for dynamic load-bearing and fatigue resistance.',
+        fullDesc: 'Combines superior fluidity during casting with mechanical properties approaching structural steel, making it suitable for heavy engineering and automotive chassis sub-assemblies.',
+        images: [ASSETS.cncPrecision, ASSETS.metalComponents, ASSETS.qualityInspection],
+        specs: [
+          { label: 'Material Grade', value: '[Editable Specification — SG 400/15 or SG 500/7]' },
+          { label: 'Machining', value: 'Multi-Axis Drilling, Milling & Tapping' },
+          { label: 'Inspection Protocol', value: 'Dimensional Verification & Batch Traceability' },
+          { label: 'Weight / Dimensions', value: '[Editable Specification — Per Technical Drawing]' }
+        ],
+        applications: ['Heavy Engineering', 'Automotive & Transport Sub-Assemblies', 'Construction Equipment', 'Industrial Valves']
+      },
+      {
+        id: 'ss-architectural-hinge',
+        name: 'Stainless Steel Heavy Architectural Hinge',
+        category: 'Stainless Steel',
+        material: 'Austenitic Stainless Steel (SS 304 / SS 316)',
+        featured: true,
+        shortDesc: 'Precision-machined stainless steel butt hinge with low-friction bearing washers for commercial and architectural doors.',
+        fullDesc: 'Crafted from corrosion-resistant stainless steel grades with brushed satin or mirror finishes. Designed for long-cycle reliability in high-traffic commercial and coastal environments.',
+        images: [
+          'assets/steel-gallery-board.png',
+          'assets/steel-hinge-bar.jpeg',
+          'assets/steel-door-handles.jpeg',
+          'assets/steel-lever-handles.jpeg'
+        ],
+        specs: [
+          { label: 'Material Grade', value: '[Editable Specification — SS 304 / SS 316]' },
+          { label: 'Surface Finish', value: 'Satin Brushed / Matte / PVD Options' },
+          { label: 'Leaf Thickness', value: '[Editable Specification — e.g., 2.5mm to 4.0mm]' },
+          { label: 'Fasteners Included', value: 'Matching Stainless Steel Wood/Machine Screws' }
+        ],
+        applications: ['Commercial Doors', 'Architectural Facades', 'Hospitality & Institutional Buildings', 'Marine Hardware']
+      },
+      {
+        id: 'al-precision-enclosure',
+        name: 'Aluminium Die-Cast & Machined Bracket',
+        category: 'Aluminium',
+        material: 'Industrial Aluminium Alloy',
+        featured: true,
+        shortDesc: 'Lightweight, corrosion-resistant aluminium structural mounting bracket with precision-milled mating surfaces.',
+        fullDesc: 'Offers an optimal strength-to-weight ratio with clean surface aesthetics. Available with anodized, powder-coated, or natural mill finishes for indoor and outdoor assemblies.',
+        images: ['assets/embedded-09.webp',
+          'assets/embedded-23.webp',
+          'assets/embedded-24.webp',
+          'assets/embedded-25.webp',
+          'assets/embedded-26.webp'],
+        specs: [
+          { label: 'Alloy Specification', value: '[Editable Specification — ADC12 / LM6 / 6061-T6]' },
+          { label: 'Finish Options', value: 'Clear Anodized / Powder Coated / Natural' },
+          { label: 'Tolerance Class', value: '[Editable Specification — Custom CNC Tolerances]' },
+          { label: 'Customization', value: 'OEM Branding & Custom Tooling Supported' }
+        ],
+        applications: ['Architectural Glazing Systems', 'Electrical Enclosures', 'Automation Fixtures', 'Light Engineering']
+      },
+      {
+        id: 'br-precision-insert',
+        name: 'Precision Turned Brass Threaded Inserts & Fittings',
+        category: 'Brass',
+        material: 'Free-Cutting & Forging Brass',
+        featured: true,
+        shortDesc: 'High-accuracy CNC-turned brass knurled inserts, connectors, and architectural hardware components.',
+        fullDesc: 'Manufactured on precision turning centers for clean thread geometry, superior conductivity, and natural resistance to corrosion across plumbing, electrical, and hardware assemblies.',
+        images: ['assets/brass-knob-plates.jpeg',
+          'assets/embedded-28.webp',
+          'assets/embedded-29.webp',
+          'assets/embedded-10.webp',
+          'assets/embedded-30.webp'],
+        specs: [
+          { label: 'Material Grade', value: '[Editable Specification — CuZn39Pb3 / CW614N]' },
+          { label: 'Thread Profile', value: 'ISO Metric / UNC / UNF / BSW / BSP' },
+          { label: 'Surface Finish', value: 'Natural Brass / Nickel Plated / Chrome Plated' },
+          { label: 'Batch Size', value: '[Editable Specification — Prototype to Bulk Export]' }
+        ],
+        applications: ['Electrical & Switchgear', 'Sanitary & Fluid Systems', 'Molded Polymer Inserts', 'Architectural Fittings']
+      },
+      {
+        id: 'dw-mortise-handle-set',
+        name: 'Architectural Door Lever & Mortise Lock Body',
+        category: 'Door & Window Hardware',
+        material: 'Stainless Steel / Brass / Zinc Alloy',
+        featured: false,
+        shortDesc: 'Ergonomic solid-grip architectural door lever paired with a heavy-duty smooth-latching mortise lock assembly.',
+        fullDesc: 'Engineered for tactile precision, silent latch retraction, and enduring surface aesthetics across residential, hospitality, and commercial developments.',
+        images: [ASSETS.architecturalDoor, ASSETS.steelSparks, ASSETS.brassMachined],
+        specs: [
+          { label: 'Handle Material', value: '[Editable Specification — SS 304 / Solid Brass]' },
+          { label: 'Backset & Center', value: '[Editable Specification — Standard & Custom Sizes]' },
+          { label: 'Finish Options', value: 'Satin Steel / Antique Brass / Matte Black' },
+          { label: 'Door Thickness Compatibility', value: '[Editable Specification — 35mm to 65mm]' }
+        ],
+        applications: ['Commercial Offices', 'Residential Developments', 'Hospitality Projects', 'Architectural Joinery']
+      },
+      {
+        id: 'fh-cabinet-pull-bracket',
+        name: 'Minimalist Architectural Cabinet Pull & Concealed Bracket',
+        category: 'Furniture Hardware',
+        material: 'Brass / Stainless Steel / Aluminium',
+        featured: false,
+        shortDesc: 'Clean-lined architectural cabinet pulls and heavy-load concealed shelf supports for contemporary modular furniture.',
+        fullDesc: 'Combines refined geometric proportions with precision-tapped mounting bosses for effortless installation and enduring daily use.',
+        images: [ASSETS.furnitureFittings, ASSETS.brassMachined, ASSETS.aluminiumParts],
+        specs: [
+          { label: 'Center-to-Center Lengths', value: '[Editable Specification — 96mm / 128mm / 160mm / 224mm]' },
+          { label: 'Material Options', value: 'Solid Brass, SS 304, Anodized Aluminium' },
+          { label: 'Mounting Hardware', value: 'M4 Machine Screws Included' },
+          { label: 'Surface Finish', value: 'Brushed Gold / Satin Nickel / Matte Charcoal' }
+        ],
+        applications: ['Modular Kitchens', 'Wardrobes & Cabinetry', 'Commercial Retail Fixtures', 'Bespoke Furniture']
+      },
+      {
+        id: 'ih-sheet-metal-assembly',
+        name: 'Precision Stamped & Formed Sheet Metal Bracket',
+        category: 'Industrial Hardware',
+        material: 'CRCA Steel / Galvanized Steel / Stainless Steel',
+        featured: false,
+        shortDesc: 'Custom progressive-stamped and CNC-bent sheet metal brackets, gussets, and industrial equipment fasteners.',
+        fullDesc: 'Manufactured with consistent bend radii, burr-free edges, and repeatable hole alignment for OEM assembly lines and structural applications.',
+        images: [ASSETS.sheetMetal, ASSETS.factoryFloor, ASSETS.cncPrecision],
+        specs: [
+          { label: 'Sheet Thickness', value: '[Editable Specification — 1.0mm to 8.0mm]' },
+          { label: 'Operations', value: 'Laser Cutting, Punching, Bending & Welding' },
+          { label: 'Surface Treatment', value: 'Zinc Plating / Powder Coating / Pickling' },
+          { label: 'Tooling Support', value: 'Custom Dies & Fixtures Developed to Print' }
+        ],
+        applications: ['Industrial Machinery', 'Electrical Cabinets', 'HVAC & Infrastructure', 'OEM Assemblies']
+      }
+    ];
+
+    // Keep the homepage Cast Iron and Stainless Steel category covers identical
+    // to the first featured product images used in the Products catalogue.
+    PRODUCT_CATEGORIES.find(cat => cat.id === 'cast-iron').image =
+      PRODUCTS.find(product => product.category === 'Cast Iron' && product.featured).images[0];
+    PRODUCT_CATEGORIES.find(cat => cat.id === 'stainless-steel').image =
+      PRODUCTS.find(product => product.category === 'Stainless Steel' && product.featured).images[0];
+
+
+    /**
+     * ========================================================================
+     * 4. EXPANDABLE GALLERY DATA STRUCTURE
+     *    Categories: Products, Manufacturing, Infrastructure, Factory, Processes, Other
+     * ========================================================================
+     */
+    const GALLERY_ITEMS = [
+      {
+        id: 'gal-factory-1',
+        title: 'Production Floor & Machinery',
+        category: 'Factory',
+        caption: 'A look across the workshop and the machinery supporting day-to-day hardware production.',
+        image: 'assets/embedded-31.webp'
+      },
+      {
+        id: 'gal-factory-2',
+        title: 'Grinding & Surface Finishing',
+        category: 'Factory',
+        caption: 'Metal components are carefully ground and finished by hand and machine.',
+        image: 'assets/embedded-32.webp'
+      },
+      {
+        id: 'gal-factory-3',
+        title: 'Metal Pressing & Forming',
+        category: 'Factory',
+        caption: 'Sheet metal is pressed and shaped into precise hardware profiles.',
+        image: 'assets/embedded-33.webp'
+      },
+      {
+        id: 'gal-factory-4',
+        title: 'Welding & Fabrication',
+        category: 'Factory',
+        caption: 'Skilled fabrication work brings individual metal parts together.',
+        image: 'assets/embedded-34.webp'
+      },
+      {
+        id: 'gal-factory-5',
+        title: 'Drilling & Precision Machining',
+        category: 'Factory',
+        caption: 'Careful drilling and machining prepare components for accurate assembly.',
+        image: 'assets/embedded-35.webp'
+      },
+      {
+        id: 'gal-factory-6',
+        title: 'Cutting & Workshop Operations',
+        category: 'Factory',
+        caption: 'Metal sections are cut and prepared for the next stage of production.',
+        image: 'assets/embedded-36.webp'
+      },
+      {
+        id: 'gal-factory-7',
+        title: 'Precision Turning & Machining',
+        category: 'Factory',
+        caption: 'A close look at precision turning work, where metal components are shaped on the machine for accurate fit and finish.',
+        image: 'assets/embedded-37.webp'
+      },
+      {
+        id: 'gal-factory-8',
+        title: 'Skilled Hands at Work',
+        category: 'Factory',
+        caption: 'Our workshop team carries out hands-on grinding and finishing as part of the component production process.',
+        image: 'assets/embedded-38.webp'
+      },
+      {
+        id: 'gal-factory-9',
+        title: 'Surface Polishing in Progress',
+        category: 'Factory',
+        caption: 'Metal hardware components are brought to a smoother finish through careful polishing and operator attention.',
+        image: 'assets/embedded-39.webp'
+      },
+      {
+        id: 'gal-factory-10',
+        title: 'Workshop Craftsmanship',
+        category: 'Factory',
+        caption: 'An inside view of the people and processes behind the preparation and finishing of hardware components.',
+        image: 'assets/embedded-40.webp'
+      },
+      {
+        id: 'gal-factory-11',
+        title: 'Fine Polishing & Finishing',
+        category: 'Factory',
+        caption: 'Individual metal pieces receive detailed surface treatment to refine their appearance and finish.',
+        image: 'assets/embedded-41.webp'
+      },
+      {
+        id: 'gal-factory-12',
+        title: 'Dimensional Quality Checks',
+        category: 'Factory',
+        caption: 'Components are checked with measuring tools to help verify dimensions during the manufacturing process.',
+        image: 'assets/embedded-42.webp'
+      },
+      {
+        id: 'gal-factory-13',
+        title: 'Precision Component Inspection',
+        category: 'Factory',
+        caption: 'Close-up measurement and inspection help maintain consistency across manufactured metal parts.',
+        image: 'assets/embedded-43.webp'
+      },
+      {
+        id: 'gal-factory-14',
+        title: 'Machine Operations',
+        category: 'Factory',
+        caption: 'Workshop machinery supports the shaping and preparation of metal components through controlled operations.',
+        image: 'assets/embedded-44.webp'
+      },
+      {
+        id: 'gal-factory-15',
+        title: 'Polishing & Surface Refinement',
+        category: 'Factory',
+        caption: 'A polishing operation refines the surface of a long metal component as it moves through the finishing stage.',
+        image: 'assets/embedded-45.webp'
+      },
+      {
+        id: 'gal-factory-16',
+        title: 'Production in Motion',
+        category: 'Factory',
+        caption: 'A view of day-to-day workshop activity, with operators working at machinery and preparing hardware components.',
+        image: 'assets/embedded-46.webp'
+      }
+    ];
+
+    /**
+     * ========================================================================
+     * 6. APPLICATION STATE & HASH ROUTER
+     * ========================================================================
+     */
+    const AppState = {
+      route: 'home',
+      params: {},
+      productFilter: 'All',
+      productSearch: '',
+      galleryFilter: 'All',
+      lightboxIndex: 0,
+      lightboxItems: GALLERY_ITEMS,
+      prefilledInterest: ''
+    };
+
+    /**
+     * Parse URL hash into route + query params (e.g., #product-details?id=ci-flange-housing)
+     */
+    function parseHash() {
+      const rawHash = window.location.hash.replace(/^#/, '') || 'home';
+      const [pathPart, queryPart] = rawHash.split('?');
+      const params = {};
+      if (queryPart) {
+        new URLSearchParams(queryPart).forEach((val, key) => {
+          params[key] = val;
+        });
+      }
+      const validRoutes = [
+        'home', 'about', 'products', 'product-details',
+        'infrastructure', 'gallery',
+        'quality', 'contact'
+      ];
+      return {
+        route: validRoutes.includes(pathPart) ? pathPart : 'home',
+        params
+      };
+    }
+
+    /**
+     * Navigate programmatically via hash update
+     */
+    function navigateTo(hashUrl) {
+      window.location.hash = hashUrl;
+    }
+
+    /**
+     * Update sticky header visual mode (transparent over hero on #home, solid elsewhere)
+     */
+    function updateHeaderAppearance() {
+      const header = document.getElementById('site-header');
+      if (!header) return;
+      const isScrolled = window.scrollY >= 60;
+      const isHomeTop = AppState.route === 'home' && !isScrolled;
+
+      header.classList.toggle('is-scrolled', isScrolled);
+      updateHeaderLogoColor(!isHomeTop);
+
+      if (isHomeTop) {
+        header.classList.remove('header-solid');
+        header.classList.add('header-transparent');
+      } else {
+        header.classList.remove('header-transparent');
+        header.classList.add('header-solid');
+      }
+    }
+
+    /**
+     * Highlight active navigation link
+     */
+    function updateActiveNav() {
+      const current = AppState.route;
+      const mappedRoute =
+        current === 'product-details' ? 'products' :
+        current;
+
+      document.querySelectorAll('.nav-link-item').forEach(link => {
+        const target = link.getAttribute('data-route');
+        if (target === mappedRoute) {
+          link.classList.add('active');
+        } else {
+          link.classList.remove('active');
+        }
+      });
+    }
+
+    /**
+     * ========================================================================
+     * 7. REUSABLE UI PARTIALS (Page Banner, Strong Dark CTA, Cards)
+     * ========================================================================
+     */
+    function renderPageBanner({ eyebrow, title, subtitle, bgImage }) {
+      return `
+        <section class="relative pt-28 pb-20 lg:pt-36 lg:pb-24 bg-brand-dark text-white overflow-hidden border-b border-white/10">
+          <div class="absolute inset-0">
+            <img src="${bgImage}" alt="${title}" onerror="this.src='${ASSETS.fallback}'"
+                 class="w-full h-full object-cover opacity-25 scale-105" />
+            <div class="absolute inset-0 bg-gradient-to-r from-brand-dark via-brand-dark/90 to-brand-dark/70"></div>
+          </div>
+          <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl">
+              <div class="flex items-center gap-3 mb-4">
+                <span class="h-[1.5px] w-10 bg-brand-gold"></span>
+                <span class="font-heading text-xs font-semibold uppercase tracking-[0.22em] text-brand-gold">${eyebrow}</span>
+              </div>
+              <h1 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white uppercase leading-tight">
+                ${title}
+              </h1>
+              <p class="mt-5 text-base sm:text-lg text-neutral-300 font-light leading-relaxed max-w-2xl">
+                ${subtitle}
+              </p>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderStrongCtaSection() {
+      return `
+        <section class="bg-brand-dark text-white py-20 lg:py-24 relative overflow-hidden border-t border-white/10">
+          <!-- Subtle Architectural Corner Accents -->
+          <div class="hidden lg:block absolute top-8 left-8 w-16 h-16 border-t border-l border-brand-gold/40"></div>
+          <div class="hidden lg:block absolute bottom-8 right-8 w-16 h-16 border-b border-r border-brand-gold/40"></div>
+
+          <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal-up">
+            <span class="inline-block font-heading text-xs font-semibold uppercase tracking-[0.24em] text-brand-gold mb-4">
+              B2B Manufacturing &amp; Global Export
+            </span>
+            <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white leading-tight">
+              Looking for a Reliable Hardware Manufacturing Partner?
+            </h2>
+            <p class="mt-5 text-base sm:text-lg text-neutral-300 font-light max-w-2xl mx-auto leading-relaxed">
+              Let's discuss your requirements and explore how Madhav Hardware can support your business.
+            </p>
+            <div class="mt-9 flex flex-wrap items-center justify-center gap-4">
+              <a href="#contact" class="inline-flex items-center gap-3 bg-brand-gold hover:bg-brand-goldHover text-white font-heading text-xs font-semibold uppercase tracking-[0.18em] px-8 py-4 transition-colors duration-300">
+                <span>Get in Touch</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="square" d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </a>
+              <a href="#products" class="inline-flex items-center gap-2 border border-white/25 hover:border-brand-gold text-white hover:text-brand-gold font-heading text-xs font-semibold uppercase tracking-[0.18em] px-8 py-4 transition-colors duration-300">
+                <span>Browse Product Range</span>
+              </a>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderProductCard(product) {
+      return `
+        <article class="group bg-white border border-brand-border hover:border-brand-gold/80 transition-all duration-300 flex flex-col justify-between reveal-up">
+          <div>
+            <div class="img-zoom-wrap relative aspect-[4/3] bg-brand-secondary border-b border-brand-border">
+              <img src="${product.images[0]}" alt="${product.name}" loading="lazy" onerror="this.src='${ASSETS.fallback}'"
+                   class="w-full h-full object-cover" />
+              <span class="absolute top-3 left-3 bg-brand-dark/90 text-white font-heading text-[10px] font-semibold uppercase tracking-[0.16em] px-3 py-1.5 border-l-2 border-brand-gold">
+                ${product.category}
+              </span>
+            </div>
+            <div class="p-6">
+              <p class="font-heading text-[11px] font-semibold uppercase tracking-[0.14em] text-brand-gold mb-2">
+                ${product.material}
+              </p>
+              <h3 class="font-heading text-lg font-bold text-brand-charcoal group-hover:text-brand-gold transition-colors leading-snug">
+                <a href="#product-details?id=${product.id}">${product.name}</a>
+              </h3>
+              <p class="mt-3 text-sm text-brand-muted leading-relaxed line-clamp-3">
+                ${product.shortDesc}
+              </p>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 pt-3 border-t border-brand-border/70 flex items-center gap-3">
+            <a href="#product-details?id=${product.id}"
+               class="flex-1 text-center border border-brand-charcoal text-brand-charcoal hover:bg-brand-charcoal hover:text-white font-heading text-[11px] font-semibold uppercase tracking-[0.14em] py-3 px-3 transition-colors">
+              View Details
+            </a>
+            <button type="button" onclick="enquireForProduct('${product.category.replace(/'/g, "\\'")}', '${product.name.replace(/'/g, "\\'")}')"
+                    class="flex-1 text-center bg-brand-gold hover:bg-brand-goldHover text-white font-heading text-[11px] font-semibold uppercase tracking-[0.14em] py-3 px-3 transition-colors">
+              Enquire Now
+            </button>
+          </div>
+        </article>
+      `;
+    }
+
+    /**
+     * ========================================================================
+     * 8. VIEW 1: HOMEPAGE (All 13 Requested Sections)
+     * ========================================================================
+     */
+    function renderHomeView() {
+      const featuredProducts = PRODUCTS.filter(p => p.featured && p.id !== 'sg-ductile-bracket').slice(0, 6);
+      const previewGallery = GALLERY_ITEMS.slice(0, 6);
+
+      return `
+        <!-- SECTION 2: FULL-WIDTH EDITORIAL HERO SECTION -->
+        <section id="view-home" class="hero-section relative min-h-[92vh] flex items-center bg-brand-dark text-white pt-28 pb-16 overflow-hidden">
+          <div class="absolute inset-0" aria-hidden="true">
+            <!-- Full-screen factory video background; no static image overlay -->
+            <video
+              class="hero-background-video"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="auto"
+              aria-hidden="true"
+              tabindex="-1">
+              <source src="assets/factory-background.mp4" type="video/mp4" />
+            </video>
+
+            <!-- Dark gradient keeps the foreground text and logo readable -->
+            <div class="absolute inset-0 bg-gradient-to-r from-brand-dark/55 via-brand-dark/30 to-brand-dark/10"></div>
+          </div>
+
+          <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-10">
+            <div class="max-w-3xl view-fade-in">
+              <!-- Official Madhav Hardware Logo (Sub-Headline Cropped) with Silhouette-Clamped Shine -->
+              <div class="hero-logo-stage" aria-label="MADHAV HARDWARE">
+                <canvas id="hero-logo-canvas" role="img" aria-label="MADHAV HARDWARE Logo"></canvas>
+              </div>
+
+              <div class="block">
+                <div class="hero-tagline-badge inline-flex items-center gap-3 border border-white/20 bg-black/35 px-4 py-2 mb-7">
+                  <span class="w-2 h-2 bg-brand-gold"></span>
+                  <span class="font-heading text-[11px] font-semibold uppercase tracking-[0.22em] text-brand-bg">
+                    OEM Manufacturer • Supplier
+                  </span>
+                </div>
+              </div>
+
+              <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.1] uppercase">
+                ENGINEERING STRENGTH.<br />
+                <span class="text-brand-gold">BUILT FOR PRECISION.</span>
+              </h1>
+
+              <p class="mt-6 text-base sm:text-xl text-neutral-200 font-light leading-relaxed max-w-2xl">
+                Manufacturing quality hardware components with precision, reliability, and commitment to excellence.
+              </p>
+
+              <div class="mt-10 flex flex-wrap items-center gap-4">
+                <a href="#products"
+                   class="inline-flex items-center gap-3 bg-brand-gold hover:bg-brand-goldHover text-white font-heading text-xs font-semibold uppercase tracking-[0.18em] px-8 py-4 transition-colors duration-300">
+                  <span>Explore Our Products</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="square" d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </a>
+                <a href="#contact"
+                   class="inline-flex items-center gap-3 border border-white/40 hover:border-brand-gold bg-white/5 hover:bg-white/10 text-white font-heading text-xs font-semibold uppercase tracking-[0.18em] px-8 py-4 transition-colors duration-300">
+                  <span>Contact Our Team</span>
+                </a>
+              </div>
+
+              <!-- Key Core Pillars Strip -->
+              <div class="mt-14 pt-8 border-t border-white/15 grid grid-cols-3 gap-6 max-w-xl">
+                <div>
+                  <span class="block font-heading text-xs font-bold uppercase tracking-[0.16em] text-brand-gold">01 / Casting</span>
+                  <span class="block text-xs sm:text-sm text-neutral-300 mt-1">Ferrous &amp; Non-Ferrous</span>
+                </div>
+                <div>
+                  <span class="block font-heading text-xs font-bold uppercase tracking-[0.16em] text-brand-gold">02 / Fabrication</span>
+                  <span class="block text-xs sm:text-sm text-neutral-300 mt-1">Sheet Metal &amp; Machining</span>
+                </div>
+                <div>
+                  <span class="block font-heading text-xs font-bold uppercase tracking-[0.16em] text-brand-gold">03 / Hardware</span>
+                  <span class="block text-xs sm:text-sm text-neutral-300 mt-1">Architectural &amp; Industrial</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 3: COMPANY INTRODUCTION -->
+        <section class="py-20 lg:py-28 bg-brand-bg border-b border-brand-border">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+              <div class="lg:col-span-6 reveal-up">
+                <div class="relative">
+                  <div class="img-zoom-wrap border border-brand-border bg-brand-secondary">
+                    <img src="assets/embedded-47.webp" alt="Precision Metal Grinding and Hardware Finishing"
+                         loading="lazy" onerror="this.src='${ASSETS.fallback}'"
+                         class="w-full aspect-[4/3] object-cover" />
+                  </div>
+                  <div class="hidden sm:block absolute -bottom-5 -right-5 bg-brand-dark text-white px-6 py-4 border-l-4 border-brand-gold">
+                    <span class="block font-heading text-[11px] uppercase tracking-[0.2em] text-brand-gold">Madhav Hardware</span>
+                    <span class="block font-heading text-xs font-semibold uppercase tracking-[0.14em] mt-1">Industrial &amp; Architectural Solutions</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="lg:col-span-6 space-y-6 reveal-up">
+                <div class="flex items-center gap-3">
+                  <span class="h-[1.5px] w-10 bg-brand-gold"></span>
+                  <span class="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-brand-gold">About Madhav Hardware</span>
+                </div>
+                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-charcoal tracking-tight leading-tight">
+                  Precision in Every Component.
+                </h2>
+                <p class="text-base text-brand-charcoal/90 leading-relaxed">
+                  Madhav Hardware supplies industrial hardware, precision casting components, sheet metal assemblies, and architectural fittings.
+                </p>
+                <p class="text-sm sm:text-base text-brand-muted leading-relaxed">
+                  Serving OEMs, engineering enterprises, construction contractors, and international hardware distributors, we focus on disciplined material selection, accurate dimensional execution, and reliable supply continuity across every order.
+                </p>
+
+                <div class="pt-4 grid grid-cols-1 sm:grid-cols-2 gap-4 border-t border-brand-border">
+                  <div class="flex items-start gap-3">
+                    <span class="w-2 h-2 bg-brand-gold mt-2 flex-shrink-0"></span>
+                    <div>
+                      <h4 class="font-heading text-xs font-bold uppercase tracking-[0.14em] text-brand-charcoal">Multi-Metal Capability</h4>
+                      <p class="text-xs text-brand-muted mt-1">Cast Iron, SG Iron, Malleable Iron, SS, Brass &amp; Aluminium.</p>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-3">
+                    <span class="w-2 h-2 bg-brand-gold mt-2 flex-shrink-0"></span>
+                    <div>
+                      <h4 class="font-heading text-xs font-bold uppercase tracking-[0.14em] text-brand-charcoal">Export-Ready Execution</h4>
+                      <p class="text-xs text-brand-muted mt-1">Standardized inspection and protective global dispatch packaging.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Leadership Attribution Line -->
+                <div class="pt-4 border-t border-brand-border flex flex-wrap items-center justify-between gap-3">
+                  <div class="flex items-center gap-3">
+                    <span class="w-6 h-[1.5px] bg-brand-gold"></span>
+                    <p class="text-xs sm:text-sm text-brand-charcoal">
+                      Led by <strong class="font-heading font-bold">Aditya Sharma</strong>, <span class="text-brand-muted">Co-Founder</span>
+                    </p>
+                  </div>
+                  <a href="#about" class="font-heading text-[11px] font-bold uppercase tracking-[0.14em] text-brand-gold hover:text-brand-charcoal transition-colors">
+                    Leadership Profile &rarr;
+                  </a>
+                </div>
+
+                <div class="pt-2">
+                  <a href="#about" class="inline-flex items-center gap-3 bg-brand-charcoal hover:bg-brand-gold text-white font-heading text-xs font-semibold uppercase tracking-[0.16em] px-7 py-3.5 transition-colors">
+                    <span>Discover Our Profile</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="square" d="M5 12h14M13 6l6 6-6 6" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 4: PRODUCT CATEGORIES (All 9 Categories) -->
+        <section class="py-20 lg:py-28 bg-brand-secondary border-b border-brand-border">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6 reveal-up">
+              <div>
+                <div class="flex items-center gap-3 mb-3">
+                  <span class="h-[1.5px] w-10 bg-brand-gold"></span>
+                  <span class="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-brand-gold">Material Categories</span>
+                </div>
+                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-charcoal tracking-tight">
+                  Our Product Range
+                </h2>
+              </div>
+              <p class="text-sm text-brand-muted max-w-md leading-relaxed">
+                Explore our five core material ranges, each supported by dedicated manufacturing expertise and components developed to meet demanding technical requirements.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+              ${PRODUCT_CATEGORIES.map((cat, idx) => `
+                <div class="group bg-brand-bg border border-brand-border hover:border-brand-gold transition-all duration-300 flex flex-col justify-between reveal-up">
+                  <div>
+                    <div class="img-zoom-wrap relative aspect-[16/10] bg-brand-dark border-b border-brand-border">
+                      <img src="${cat.image}" alt="${cat.name}" loading="lazy" onerror="this.src='${ASSETS.fallback}'"
+                           class="w-full h-full object-cover" />
+                      <span class="absolute top-3 right-3 bg-brand-bg/95 text-brand-charcoal font-heading text-[10px] font-bold tracking-[0.18em] px-2.5 py-1 border border-brand-border">
+                        0${idx + 1}
+                      </span>
+                    </div>
+                    <div class="p-6">
+                      <h3 class="font-heading text-lg font-bold text-brand-charcoal group-hover:text-brand-gold transition-colors">
+                        ${cat.name}
+                      </h3>
+                      <p class="mt-2.5 text-sm text-brand-muted leading-relaxed">
+                        ${cat.shortDesc}
+                      </p>
+                    </div>
+                  </div>
+                  <div class="px-6 pb-6 pt-2">
+                    <a href="#products?category=${encodeURIComponent(cat.filterKey)}"
+                       class="inline-flex items-center gap-2 font-heading text-xs font-bold uppercase tracking-[0.16em] text-brand-charcoal group-hover:text-brand-gold transition-colors">
+                      <span>Explore Products</span>
+                      <svg class="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="square" d="M5 12h14M13 6l6 6-6 6" />
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 5: WHY CHOOSE MADHAV HARDWARE (5 Minimal Line-Icon Feature Blocks) -->
+        <section class="py-20 lg:py-28 bg-brand-bg border-b border-brand-border">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-14 reveal-up">
+              <div class="flex items-center gap-3 mb-3">
+                <span class="h-[1.5px] w-10 bg-brand-gold"></span>
+                <span class="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-brand-gold">Core Strengths</span>
+              </div>
+              <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-charcoal tracking-tight">
+                Built on Quality. Driven by Precision.
+              </h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+              <!-- Feature 1 -->
+              <div class="bg-white border border-brand-border p-6 hover:border-brand-gold transition-colors reveal-up">
+                <div class="w-11 h-11 border border-brand-gold/40 flex items-center justify-center text-brand-gold mb-5">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M12 3v4M12 17v4M3 12h4M17 12h4" />
+                    <circle cx="12" cy="12" r="2" />
+                  </svg>
+                </div>
+                <h3 class="font-heading text-sm font-bold uppercase tracking-[0.1em] text-brand-charcoal">
+                  Precision Manufacturing
+                </h3>
+                <p class="mt-3 text-xs sm:text-sm text-brand-muted leading-relaxed">
+                  Controlled casting, forming, and machining processes built for repeatable dimensional accuracy.
+                </p>
+              </div>
+
+              <!-- Feature 2 -->
+              <div class="bg-white border border-brand-border p-6 hover:border-brand-gold transition-colors reveal-up">
+                <div class="w-11 h-11 border border-brand-gold/40 flex items-center justify-center text-brand-gold mb-5">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                    <path stroke-linecap="square" d="M12 2L3 7v10l9 5 9-5V7l-9-5z" />
+                    <path d="M3 7l9 5 9-5M12 22V12" />
+                  </svg>
+                </div>
+                <h3 class="font-heading text-sm font-bold uppercase tracking-[0.1em] text-brand-charcoal">
+                  Material Quality
+                </h3>
+                <p class="mt-3 text-xs sm:text-sm text-brand-muted leading-relaxed">
+                  Carefully selected ferrous and non-ferrous grades matched to structural and environmental demands.
+                </p>
+              </div>
+
+              <!-- Feature 3 -->
+              <div class="bg-white border border-brand-border p-6 hover:border-brand-gold transition-colors reveal-up">
+                <div class="w-11 h-11 border border-brand-gold/40 flex items-center justify-center text-brand-gold mb-5">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                    <rect x="2" y="7" width="14" height="10" />
+                    <path d="M16 10h4l2 3v4h-6v-7z" />
+                    <circle cx="6.5" cy="18.5" r="1.5" />
+                    <circle cx="18.5" cy="18.5" r="1.5" />
+                  </svg>
+                </div>
+                <h3 class="font-heading text-sm font-bold uppercase tracking-[0.1em] text-brand-charcoal">
+                  Reliable Supply
+                </h3>
+                <p class="mt-3 text-xs sm:text-sm text-brand-muted leading-relaxed">
+                  Disciplined production scheduling and export-safe packaging for dependable domestic and global delivery.
+                </p>
+              </div>
+
+              <!-- Feature 4 -->
+              <div class="bg-white border border-brand-border p-6 hover:border-brand-gold transition-colors reveal-up">
+                <div class="w-11 h-11 border border-brand-gold/40 flex items-center justify-center text-brand-gold mb-5">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                    <path stroke-linecap="square" d="M4 20h16M6 20V8l6-4 6 4v12" />
+                    <path d="M10 12h4v8h-4z" />
+                  </svg>
+                </div>
+                <h3 class="font-heading text-sm font-bold uppercase tracking-[0.1em] text-brand-charcoal">
+                  Industry-Focused Solutions
+                </h3>
+                <p class="mt-3 text-xs sm:text-sm text-brand-muted leading-relaxed">
+                  Custom components manufactured to client drawings, samples, and OEM engineering standards.
+                </p>
+              </div>
+
+              <!-- Feature 5 -->
+              <div class="bg-white border border-brand-border p-6 hover:border-brand-gold transition-colors reveal-up">
+                <div class="w-11 h-11 border border-brand-gold/40 flex items-center justify-center text-brand-gold mb-5">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                    <path stroke-linecap="square" d="M16 11c1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3 1.34 3 3 3zM8 11c1.66 0 3-1.34 3-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3z" />
+                    <path d="M2 19c0-2.67 5.33-4 8-4M14 15c2.67 0 8 1.33 8 4" />
+                  </svg>
+                </div>
+                <h3 class="font-heading text-sm font-bold uppercase tracking-[0.1em] text-brand-charcoal">
+                  Customer Commitment
+                </h3>
+                <p class="mt-3 text-xs sm:text-sm text-brand-muted leading-relaxed">
+                  Responsive technical communication and transparent partnership from initial RFQ to final dispatch.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 6: CUSTOM PRODUCT DEVELOPMENT & R&D -->
+        <section class="py-20 lg:py-28 bg-brand-secondary border-b border-brand-border">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+              <div class="lg:col-span-5 space-y-6 reveal-up">
+                <div class="flex items-center gap-3">
+                  <span class="h-[1.5px] w-10 bg-brand-gold"></span>
+                  <span class="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-brand-gold">Production Capabilities</span>
+                </div>
+                <h2 class="font-heading text-3xl sm:text-4xl font-bold text-brand-charcoal tracking-tight leading-tight">
+                  Have a Product Idea? Let's Develop It Together.
+                </h2>
+                <p class="text-sm sm:text-base text-brand-muted leading-relaxed">
+                  Have a sample, drawing, or a specific product requirement? Work with our team to explore custom product development, dimensional measurement, and manufacturing tailored to your requirements.
+                </p>
+
+                <div class="bg-brand-bg border border-brand-border p-5 space-y-3">
+                  <div class="flex items-center justify-between text-xs border-b border-brand-border pb-2.5">
+                    <span class="font-heading font-semibold uppercase tracking-wider text-brand-charcoal">Custom Product Development</span>
+                    <span class="text-brand-muted">Built around your requirements</span>
+                  </div>
+                  <div class="flex items-center justify-between text-xs border-b border-brand-border pb-2.5">
+                    <span class="font-heading font-semibold uppercase tracking-wider text-brand-charcoal">Sample &amp; Dimensional Assessment</span>
+                    <span class="text-brand-muted">Measurements and specifications</span>
+                  </div>
+                  <div class="flex items-center justify-between text-xs">
+                    <span class="font-heading font-semibold uppercase tracking-wider text-brand-charcoal">Custom Manufacturing</span>
+                    <span class="text-brand-muted">To agreed drawings or samples</span>
+                  </div>
+                </div>
+
+                <div class="pt-2">
+                  <a href="#infrastructure"
+                     class="inline-flex items-center gap-3 bg-brand-gold hover:bg-brand-goldHover text-white font-heading text-xs font-semibold uppercase tracking-[0.16em] px-7 py-4 transition-colors">
+                    <span>Explore Custom R&amp;D</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="square" d="M5 12h14M13 6l6 6-6 6" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Madhav Hardware Factory Photography Grid -->
+              <div class="lg:col-span-7 grid grid-cols-12 gap-4 reveal-up">
+                <div class="col-span-12 sm:col-span-7 img-zoom-wrap border border-brand-border bg-brand-dark">
+                  <img src="${ASSETS.factoryTeam}" alt="Madhav Hardware team at work in the factory" loading="lazy"
+                       class="w-full h-56 sm:h-64 object-cover" />
+                </div>
+                <div class="col-span-12 sm:col-span-5 img-zoom-wrap border border-brand-border bg-brand-dark">
+                  <img src="${ASSETS.grindingWorkshop}" alt="Metal grinding and finishing at Madhav Hardware" loading="lazy"
+                       class="w-full h-56 sm:h-64 object-cover" />
+                </div>
+                <div class="col-span-12 sm:col-span-5 img-zoom-wrap border border-brand-border bg-brand-dark">
+                  <img src="${ASSETS.factoryFloorWide}" alt="Madhav Hardware factory production floor" loading="lazy"
+                       class="w-full h-48 sm:h-52 object-cover" />
+                </div>
+                <div class="col-span-12 sm:col-span-7 img-zoom-wrap border border-brand-border bg-brand-dark">
+                  <img src="${ASSETS.qualityControl}" alt="Quality control equipment at the factory" loading="lazy"
+                       class="w-full h-48 sm:h-52 object-cover" />
+                </div>
+                <div class="col-span-12 sm:col-span-7 img-zoom-wrap border border-brand-border bg-brand-dark">
+                  <img src="${ASSETS.metalFinishing}" alt="Madhav Hardware metal component finishing" loading="lazy"
+                       class="w-full h-48 sm:h-52 object-cover" />
+                </div>
+                <div class="col-span-12 sm:col-span-5 img-zoom-wrap border border-brand-border bg-brand-dark">
+                  <img src="${ASSETS.componentInspection}" alt="Inspection and handling of finished hardware components" loading="lazy"
+                       class="w-full h-48 sm:h-52 object-cover" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 7: FEATURED PRODUCTS CATALOGUE SHOWCASE -->
+        <section class="py-20 lg:py-28 bg-brand-bg border-b border-brand-border">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6 reveal-up">
+              <div>
+                <div class="flex items-center gap-3 mb-3">
+                  <span class="h-[1.5px] w-10 bg-brand-gold"></span>
+                  <span class="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-brand-gold">Industrial Catalogue</span>
+                </div>
+                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-charcoal tracking-tight">
+                  Featured Components
+                </h2>
+              </div>
+              <a href="#products" class="inline-flex items-center gap-2 border border-brand-charcoal text-brand-charcoal hover:bg-brand-charcoal hover:text-white font-heading text-xs font-semibold uppercase tracking-[0.16em] px-6 py-3.5 transition-colors self-start md:self-auto">
+                <span>View Complete Catalogue</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="square" d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              ${featuredProducts.map(renderProductCard).join('')}
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 8: QUALITY ASSURANCE (Editorial Standard, Zero Fake ISO Claims) -->
+        <section class="py-20 lg:py-28 bg-brand-secondary border-b border-brand-border">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+              <div class="lg:col-span-6 order-2 lg:order-1 space-y-6 reveal-up">
+                <div class="flex items-center gap-3">
+                  <span class="h-[1.5px] w-10 bg-brand-gold"></span>
+                  <span class="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-brand-gold">Inspection &amp; Consistency</span>
+                </div>
+                <h2 class="font-heading text-3xl sm:text-4xl font-bold text-brand-charcoal tracking-tight leading-tight">
+                  Quality Is Not an Option. It's Our Standard.
+                </h2>
+                <p class="text-sm sm:text-base text-brand-muted leading-relaxed">
+                  Every component manufactured at Madhav Hardware undergoes structured verification—from raw material grade checks to in-process dimensional gauging and final surface inspection before dispatch.
+                </p>
+
+                <div class="space-y-4 pt-2">
+                  <div class="bg-brand-bg border-l-2 border-brand-gold p-4">
+                    <h4 class="font-heading text-xs font-bold uppercase tracking-[0.14em] text-brand-charcoal">Material Selection &amp; Verification</h4>
+                    <p class="text-xs sm:text-sm text-brand-muted mt-1">Strict adherence to specified alloy compositions for structural integrity and corrosion resistance.</p>
+                  </div>
+                  <div class="bg-brand-bg border-l-2 border-brand-gold p-4">
+                    <h4 class="font-heading text-xs font-bold uppercase tracking-[0.14em] text-brand-charcoal">Dimensional &amp; Surface Inspection</h4>
+                    <p class="text-xs sm:text-sm text-brand-muted mt-1">Stage-wise measurement checks ensuring accurate fitment, thread precision, and clean surface finish.</p>
+                  </div>
+                </div>
+
+                <div class="pt-2">
+                  <a href="#quality" class="inline-flex items-center gap-2 font-heading text-xs font-bold uppercase tracking-[0.16em] text-brand-charcoal hover:text-brand-gold transition-colors">
+                    <span>Read Our Quality Protocol</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="square" d="M5 12h14M13 6l6 6-6 6" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+
+              <div class="lg:col-span-6 order-1 lg:order-2 reveal-up">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div class="img-zoom-wrap border border-brand-border bg-brand-dark overflow-hidden">
+                    <img src="assets/embedded-48.webp" alt="Madhav Hardware team working at the factory" loading="lazy"
+                         class="w-full aspect-[4/3] object-cover" />
+                  </div>
+                  <div class="img-zoom-wrap border border-brand-border bg-brand-dark overflow-hidden">
+                    <img src="assets/embedded-49.webp" alt="Precision drilling of stainless steel hardware components" loading="lazy"
+                         class="w-full aspect-[4/3] object-cover" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 9: INDUSTRIES WE SERVE -->
+        <section class="py-20 lg:py-24 bg-brand-bg border-b border-brand-border">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14 reveal-up">
+              <span class="font-heading text-xs font-semibold uppercase tracking-[0.22em] text-brand-gold">Sectors &amp; Applications</span>
+              <h2 class="font-heading text-3xl sm:text-4xl font-bold text-brand-charcoal mt-3 tracking-tight">
+                Industries We Serve
+              </h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal-up">
+              ${[
+                { num: '01', name: 'Construction', desc: 'Structural castings, pipe clamps, scaffolding hardware, and heavy-duty site fittings.' },
+                { num: '02', name: 'Furniture Manufacturing', desc: 'Precision cabinet pulls, concealed brackets, connectors, and architectural metal accents.' },
+                { num: '03', name: 'Architectural Hardware', desc: 'Stainless steel, brass, and aluminium fittings engineered for modern commercial and residential spaces.' },
+                { num: '04', name: 'Industrial Applications', desc: 'Bearing housings, machinery brackets, sheet metal assemblies, and OEM hardware components.' },
+                { num: '05', name: 'Door & Window Manufacturing', desc: 'Heavy-duty hinges, mortise locks, stays, bolts, and precision window hardware mechanisms.' },
+                { num: '06', name: 'Engineering Applications', desc: 'Custom ferrous and non-ferrous components manufactured to client technical drawings.' }
+              ].map(ind => `
+                <div class="bg-white border border-brand-border p-7 hover:border-brand-gold transition-colors group">
+                  <span class="font-heading text-xs font-bold tracking-[0.2em] text-brand-gold block mb-3">${ind.num}</span>
+                  <h3 class="font-heading text-lg font-bold text-brand-charcoal group-hover:text-brand-gold transition-colors">${ind.name}</h3>
+                  <p class="mt-2.5 text-sm text-brand-muted leading-relaxed">${ind.desc}</p>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 10: GALLERY PREVIEW (With Interactive Lightbox) -->
+        <section class="py-20 lg:py-28 bg-brand-secondary border-b border-brand-border">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6 reveal-up">
+              <div>
+                <div class="flex items-center gap-3 mb-3">
+                  <span class="h-[1.5px] w-10 bg-brand-gold"></span>
+                  <span class="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-brand-gold">Visual Documentation</span>
+                </div>
+                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-charcoal tracking-tight">
+                  A Glimpse Into Our World.
+                </h2>
+              </div>
+              <a href="#gallery" class="inline-flex items-center gap-2 bg-brand-charcoal hover:bg-brand-gold text-white font-heading text-xs font-semibold uppercase tracking-[0.16em] px-6 py-3.5 transition-colors self-start md:self-auto">
+                <span>Explore Full Gallery</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="square" d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </a>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              ${previewGallery.map((item, index) => `
+                <button type="button" onclick="openLightbox(${index}, 'preview')"
+                        class="group relative text-left bg-brand-dark border border-brand-border overflow-hidden aspect-[4/3] focus:outline-none reveal-up">
+                  <img src="${item.image}" alt="${item.title}" loading="lazy" onerror="this.src='${ASSETS.fallback}'"
+                       class="w-full h-full object-cover opacity-90 group-hover:opacity-75 group-hover:scale-105 transition-all duration-700" />
+                  <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent"></div>
+                  <div class="absolute bottom-0 inset-x-0 p-5">
+                    <span class="font-heading text-[10px] font-semibold uppercase tracking-[0.2em] text-brand-gold block">${item.category}</span>
+                    <h3 class="font-heading text-sm font-bold text-white mt-1">${item.title}</h3>
+                  </div>
+                </button>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 12: STRONG DARK CTA SECTION -->
+        ${renderStrongCtaSection()}
+      `;
+    }
+
+    /**
+     * ========================================================================
+     * 9. VIEW 2: ABOUT US PAGE (Long-form Editorial Company Profile)
+     * ========================================================================
+     */
+    function renderAboutView() {
+      return `
+        ${renderPageBanner({
+          eyebrow: 'Company Profile',
+          title: 'About Madhav Hardware',
+          subtitle: 'A trusted OEM manufacturer and supplier committed to precision engineering, material integrity, and dependable global partnerships.',
+          bgImage: ASSETS.factoryFloor
+        })}
+
+        <!-- Editorial Intro -->
+        <section class="py-20 lg:py-24 bg-brand-bg border-b border-brand-border">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+              <div class="lg:col-span-6 space-y-6 reveal-up">
+                <span class="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-brand-gold">Who We Are</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-bold text-brand-charcoal leading-tight">
+                  Manufacturing Strength Grounded in Disciplined Craftsmanship.
+                </h2>
+                <p class="text-base text-brand-charcoal/90 leading-relaxed">
+                  Madhav Hardware operates at the intersection of traditional metallurgical expertise and modern precision manufacturing. We produce cast metal components, sheet metal fabrications, and architectural &amp; industrial hardware tailored for demanding B2B supply chains.
+                </p>
+                <p class="text-sm sm:text-base text-brand-muted leading-relaxed">
+                  Rather than relying on inflated claims, we let the dimensional accuracy, surface finish, and structural dependability of our components speak for our capabilities. Every order—whether standard hardware or custom OEM engineering parts—is executed with strict attention to specification.
+                </p>
+              </div>
+              <div class="lg:col-span-6 reveal-up">
+                <div class="img-zoom-wrap border border-brand-border">
+                  <img src="assets/embedded-48.webp" alt="Madhav Hardware Workshop Team at Work" loading="lazy" onerror="this.src='${ASSETS.fallback}'"
+                       class="w-full aspect-[4/3] object-cover" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Leadership & Owner Profile: Aditya Sharma -->
+        <section id="about-leadership" class="py-20 lg:py-28 bg-white border-b border-brand-border">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+
+              <!-- Left: Aditya Sharma — Co-Founder Portrait -->
+              <div class="lg:col-span-5 reveal-up">
+                <div class="relative max-w-md mx-auto lg:mx-0">
+                  <!-- Subtle Gold Offset Corner Frame -->
+                  <div class="hidden sm:block absolute -top-3 -left-3 w-20 h-20 border-t-2 border-l-2 border-brand-gold pointer-events-none"></div>
+                  <div class="img-zoom-wrap border border-brand-border bg-brand-dark">
+                    <img src="assets/embedded-50.webp"
+                         alt="Aditya Sharma — Co-Founder, Madhav Hardware"
+                         loading="lazy"
+                         onerror="handleOwnerPhotoFallback(this)"
+                         class="w-full aspect-[4/5] object-cover object-top" />
+                  </div>
+                  <div class="bg-brand-dark text-white px-6 py-4 border-l-4 border-brand-gold">
+                    <span class="block font-heading text-sm font-bold uppercase tracking-[0.16em] text-white">
+                      Aditya Sharma
+                    </span>
+                    <span class="block font-heading text-[11px] uppercase tracking-[0.2em] text-brand-gold mt-1">
+                      Co-Founder
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right: Executive Bio & Leadership Pillars -->
+              <div class="lg:col-span-7 space-y-6 reveal-up">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                  <div class="flex items-center gap-3">
+                    <span class="h-[1.5px] w-10 bg-brand-gold"></span>
+                    <span class="font-heading text-xs font-semibold uppercase tracking-[0.22em] text-brand-gold">
+                      Leadership &amp; Stewardship
+                    </span>
+                  </div>
+                  <span class="font-heading text-[10px] uppercase tracking-[0.16em] text-brand-muted border border-brand-border bg-brand-bg px-3 py-1">
+                    Co-Founder
+                  </span>
+                </div>
+
+                <div>
+                  <h2 class="font-heading text-3xl sm:text-4xl font-bold text-brand-charcoal tracking-tight leading-tight">
+                    Aditya Sharma
+                  </h2>
+                  <p class="font-heading text-xs sm:text-sm font-semibold uppercase tracking-[0.18em] text-brand-gold mt-2">
+                    Co-Founder — Madhav Hardware
+                  </p>
+                </div>
+
+                <div class="w-16 h-[1.5px] bg-brand-gold"></div>
+
+                <p class="text-base text-brand-charcoal/90 leading-relaxed">
+                  As Co-Founder, <strong>Aditya Sharma</strong> is part of the leadership behind Madhav Hardware’s commitment to precision-manufactured cast components, sheet metal assemblies, and architectural &amp; industrial hardware that meet exact technical standards.
+                </p>
+
+                <p class="text-sm sm:text-base text-brand-muted leading-relaxed">
+                  With a focus on raw material integrity, disciplined shop-floor inspection, and transparent B2B communication, he contributes to the company’s product development, domestic OEM supply, and international export operations—supporting reliable components and responsive service from initial enquiry to final dispatch.
+                </p>
+
+                <!-- 3 Leadership Focus Pillars -->
+                <div class="pt-4 grid grid-cols-1 sm:grid-cols-3 gap-4 border-t border-brand-border">
+                  <div class="bg-brand-bg border border-brand-border p-4">
+                    <span class="font-heading text-[10px] font-bold uppercase tracking-[0.18em] text-brand-gold block">01 / Focus</span>
+                    <h4 class="font-heading text-xs font-bold uppercase tracking-[0.1em] text-brand-charcoal mt-1.5">
+                      Engineering Precision
+                    </h4>
+                    <p class="text-xs text-brand-muted mt-1 leading-relaxed">
+                      Upholding dimensional repeatability across casting and machining runs.
+                    </p>
+                  </div>
+
+                  <div class="bg-brand-bg border border-brand-border p-4">
+                    <span class="font-heading text-[10px] font-bold uppercase tracking-[0.18em] text-brand-gold block">02 / Standard</span>
+                    <h4 class="font-heading text-xs font-bold uppercase tracking-[0.1em] text-brand-charcoal mt-1.5">
+                      Material Integrity
+                    </h4>
+                    <p class="text-xs text-brand-muted mt-1 leading-relaxed">
+                      Ensuring verified ferrous and non-ferrous alloy quality in every batch.
+                    </p>
+                  </div>
+
+                  <div class="bg-brand-bg border border-brand-border p-4">
+                    <span class="font-heading text-[10px] font-bold uppercase tracking-[0.18em] text-brand-gold block">03 / Vision</span>
+                    <h4 class="font-heading text-xs font-bold uppercase tracking-[0.1em] text-brand-charcoal mt-1.5">
+                      Global Partnerships
+                    </h4>
+                    <p class="text-xs text-brand-muted mt-1 leading-relaxed">
+                      Building long-term trust with OEMs, builders, and export importers.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+        <!-- Vision & Mission Split Blocks -->
+        <section class="py-20 bg-brand-secondary border-b border-brand-border">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div class="bg-brand-bg border border-brand-border p-8 sm:p-10 reveal-up">
+                <span class="font-heading text-xs font-bold uppercase tracking-[0.2em] text-brand-gold block mb-3">01 / Our Vision</span>
+                <h3 class="font-heading text-2xl font-bold text-brand-charcoal">
+                  A Globally Trusted Name in Precision Hardware &amp; Cast Components.
+                </h3>
+                <p class="mt-4 text-sm sm:text-base text-brand-muted leading-relaxed">
+                  To be recognized across domestic and international markets as a dependable manufacturing partner known for metallurgical excellence, consistent quality, and ethical business relationships.
+                </p>
+              </div>
+
+              <div class="bg-brand-bg border border-brand-border p-8 sm:p-10 reveal-up">
+                <span class="font-heading text-xs font-bold uppercase tracking-[0.2em] text-brand-gold block mb-3">02 / Our Mission</span>
+                <h3 class="font-heading text-2xl font-bold text-brand-charcoal">
+                  Delivering Precision in Every Component &amp; Quality in Every Connection.
+                </h3>
+                <p class="mt-4 text-sm sm:text-base text-brand-muted leading-relaxed">
+                  To manufacture durable, accurately engineered ferrous, non-ferrous, and architectural hardware solutions through continuous process discipline, responsive customer collaboration, and timely global supply.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Alternating Section: Manufacturing Philosophy -->
+        <section class="py-20 lg:py-24 bg-brand-bg border-b border-brand-border">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+              <div class="lg:col-span-6 order-2 lg:order-1 reveal-up">
+                <div class="img-zoom-wrap border border-brand-border">
+                  <img src="assets/embedded-51.webp" alt="Madhav Hardware Manufacturing Process — Finishing Operations" loading="lazy"
+                       class="w-full aspect-[4/3] object-cover" />
+                </div>
+              </div>
+              <div class="lg:col-span-6 order-1 lg:order-2 space-y-5 reveal-up">
+                <span class="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-brand-gold">03 / Our Manufacturing Philosophy</span>
+                <h3 class="font-heading text-2xl sm:text-3xl font-bold text-brand-charcoal">
+                  Engineering Repeatability Across Every Production Batch.
+                </h3>
+                <p class="text-sm sm:text-base text-brand-muted leading-relaxed">
+                  In industrial hardware and casting, one-off accuracy is not enough—true manufacturing discipline lies in delivering identical dimensional tolerances across the first piece and the ten-thousandth piece.
+                </p>
+                <p class="text-sm sm:text-base text-brand-muted leading-relaxed">
+                  We structure our production workflows around clear pattern &amp; tooling maintenance, controlled machining parameters, and clean finishing processes so clients receive components ready for immediate assembly.
+                </p>
+              </div>
+            </div>
+
+            <!-- Alternating Section: Commitment to Quality -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+              <div class="lg:col-span-6 space-y-5 reveal-up">
+                <span class="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-brand-gold">04 / Commitment to Quality</span>
+                <h3 class="font-heading text-2xl sm:text-3xl font-bold text-brand-charcoal">
+                  Accountability Built Into Every Stage of Production.
+                </h3>
+                <p class="text-sm sm:text-base text-brand-muted leading-relaxed">
+                  Quality assurance at Madhav Hardware begins with raw alloy verification and continues through casting, forming, machining, surface treatment, and export packaging.
+                </p>
+                <p class="text-sm sm:text-base text-brand-muted leading-relaxed">
+                  Every shipment is checked against customer drawings and agreed technical parameters to eliminate dimensional discrepancies and protect downstream operations.
+                </p>
+              </div>
+              <div class="lg:col-span-6 reveal-up">
+                <div class="img-zoom-wrap border border-brand-border">
+                  <img src="assets/embedded-16.webp" alt="Madhav Hardware Metal Grinding and Finishing Operations" loading="lazy"
+                       class="w-full aspect-[4/3] object-cover" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Why Work With Us -->
+        <section class="py-20 bg-brand-secondary">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl mb-12 reveal-up">
+              <span class="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-brand-gold">05 / Partnership Advantage</span>
+              <h2 class="font-heading text-3xl font-bold text-brand-charcoal mt-2">Why Work With Madhav Hardware?</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal-up">
+              ${[
+                { title: 'Broad Multi-Material Range', desc: 'Single-window sourcing across Cast Iron, SG Iron, Malleable Iron, Stainless Steel, Brass, Aluminium, and Sheet Metal.' },
+                { title: 'Custom OEM & Print Execution', desc: 'Ability to develop hardware and cast components directly from client technical drawings and samples.' },
+                { title: 'Export-Oriented Logistics', desc: 'Organized documentation, protective corrosion-resistant packaging, and clear communication for international buyers.' }
+              ].map(item => `
+                <div class="bg-brand-bg border border-brand-border p-7">
+                  <div class="w-8 h-0.5 bg-brand-gold mb-4"></div>
+                  <h4 class="font-heading text-base font-bold text-brand-charcoal">${item.title}</h4>
+                  <p class="mt-2.5 text-sm text-brand-muted leading-relaxed">${item.desc}</p>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+
+        ${renderStrongCtaSection()}
+      `;
+    }
+
+    /**
+     * ========================================================================
+     * 10. VIEW 3: PRODUCTS CATALOGUE PAGE (Search + All 9 Category Filters)
+     * ========================================================================
+     */
+    function renderProductsView() {
+      const filterCategories = [
+        'Cast Iron',
+        'Stainless Steel',
+        'Malleable Iron',
+        'Brass',
+        'Aluminium'
+      ];
+
+      // Only display products belonging to the five approved material categories.
+      const availableProducts = PRODUCTS.filter(product =>
+        filterCategories.includes(product.category)
+      );
+
+      const filteredProducts = availableProducts.filter(product => {
+        const matchesCat = AppState.productFilter === 'All' || product.category === AppState.productFilter;
+        const q = AppState.productSearch.trim().toLowerCase();
+        const matchesSearch = !q ||
+          product.name.toLowerCase().includes(q) ||
+          product.category.toLowerCase().includes(q) ||
+          product.material.toLowerCase().includes(q) ||
+          product.shortDesc.toLowerCase().includes(q);
+        return matchesCat && matchesSearch;
+      });
+
+      return `
+        ${renderPageBanner({
+          eyebrow: 'Product Catalogue',
+          title: 'Industrial & Architectural Hardware',
+          subtitle: 'Explore our core material range—from durable cast iron and versatile malleable iron to corrosion-resistant stainless steel, precision brass, and lightweight aluminium components.',
+          bgImage: ASSETS.metalComponents
+        })}
+
+        <section class="py-14 lg:py-20 bg-brand-bg">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Search & Filter Control Panel -->
+            <div class="bg-white border border-brand-border p-6 mb-10 space-y-6">
+              <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                <div class="relative flex-1 max-w-xl">
+                  <input id="product-search-input" type="text" value="${AppState.productSearch}"
+                         placeholder="Search by component name, alloy, or keyword..."
+                         class="w-full bg-brand-bg border border-brand-border focus:border-brand-gold focus:outline-none pl-11 pr-4 py-3 text-sm text-brand-charcoal" />
+                  <svg class="w-4 h-4 text-brand-muted absolute left-4 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <circle cx="11" cy="11" r="7" />
+                    <path stroke-linecap="square" d="M20 20l-3.5-3.5" />
+                  </svg>
+                </div>
+
+                <div class="text-xs font-heading uppercase tracking-[0.15em] text-brand-muted">
+                  Showing <span class="text-brand-charcoal font-bold">${filteredProducts.length}</span> of ${availableProducts.length} Products
+                </div>
+              </div>
+
+              <!-- Material-Based Product Filters -->
+              <div class="pt-4 border-t border-brand-border/70">
+                <div class="mb-4">
+                  <h2 class="font-heading text-sm font-bold uppercase tracking-[0.16em] text-brand-charcoal">
+                    Explore by Material
+                  </h2>
+                  <p class="text-sm text-brand-muted mt-1">
+                    Select a material to view the components and engineered solutions available in that range.
+                  </p>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                  ${filterCategories.map(cat => {
+                    const isActive = AppState.productFilter === cat;
+                    return `
+                      <button type="button" onclick="setProductFilter('${cat.replace(/'/g, "\\'")}')"
+                              aria-pressed="${isActive}"
+                              title="${isActive ? 'Click again to show all materials' : 'Filter products by ' + cat}"
+                              class="font-heading text-[11px] font-semibold uppercase tracking-[0.12em] px-4 py-2.5 border transition-colors ${
+                                isActive
+                                  ? 'bg-brand-charcoal text-white border-brand-charcoal'
+                                  : 'bg-brand-bg text-brand-charcoal border-brand-border hover:border-brand-gold'
+                              }">
+                        ${cat}
+                      </button>
+                    `;
+                  }).join('')}
+                </div>
+              </div>
+            </div>
+
+            <!-- Responsive Product Grid -->
+            ${filteredProducts.length > 0 ? `
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                ${filteredProducts.map(renderProductCard).join('')}
+              </div>
+            ` : `
+              <div class="bg-white border border-brand-border p-12 text-center">
+                <p class="font-heading text-lg font-bold text-brand-charcoal">No matching products found.</p>
+                <p class="text-sm text-brand-muted mt-2">Try another material or broaden your search to explore more of our catalogue.</p>
+                <button type="button" onclick="resetProductFilters()"
+                        class="mt-6 bg-brand-gold text-white font-heading text-xs font-semibold uppercase tracking-[0.16em] px-6 py-3">
+                  Reset Filters
+                </button>
+              </div>
+            `}
+          </div>
+        </section>
+
+        ${renderStrongCtaSection()}
+      `;
+    }
+
+    /**
+     * ========================================================================
+     * 11. VIEW 4: PRODUCT DETAILS PAGE (Dynamic Product View + Inline Enquiry)
+     * ========================================================================
+     */
+    function renderProductDetailsView() {
+      const productId = AppState.params.id || PRODUCTS[0].id;
+      const product = PRODUCTS.find(p => p.id === productId) || PRODUCTS[0];
+      const related = PRODUCTS.filter(p => p.id !== product.id).slice(0, 3);
+
+      return `
+        <!-- Breadcrumb Header -->
+        <section class="pt-28 pb-8 bg-brand-secondary border-b border-brand-border">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-4">
+            <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs font-heading uppercase tracking-[0.14em] text-brand-muted">
+              <a href="#home" class="hover:text-brand-gold">Home</a>
+              <span>/</span>
+              <a href="#products" class="hover:text-brand-gold">Products</a>
+              <span>/</span>
+              <span class="text-brand-charcoal font-semibold">${product.name}</span>
+            </nav>
+
+            <!-- Quick Switcher for browsing products seamlessly -->
+            <div class="flex items-center gap-2">
+              <label for="quick-product-select" class="text-[11px] font-heading uppercase tracking-wider text-brand-muted">Switch Product:</label>
+              <select id="quick-product-select" onchange="navigateTo('product-details?id=' + this.value)"
+                      class="bg-white border border-brand-border text-xs font-medium text-brand-charcoal px-3 py-1.5 focus:outline-none focus:border-brand-gold">
+                ${PRODUCTS.map(p => `<option value="${p.id}" ${p.id === product.id ? 'selected' : ''}>${p.name}</option>`).join('')}
+              </select>
+            </div>
+          </div>
+        </section>
+
+        <!-- Main Product Specification & Gallery Section -->
+        <section class="py-14 lg:py-20 bg-brand-bg border-b border-brand-border">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+
+              <!-- Left: Multi-Image Gallery -->
+              <div class="lg:col-span-6 space-y-4">
+                <div class="border border-brand-border bg-white overflow-hidden aspect-[4/3]">
+                  <img id="detail-main-img" src="${product.images[0]}" alt="${product.name}"
+                       onerror="this.src='${ASSETS.fallback}'"
+                       class="w-full h-full object-cover" />
+                </div>
+                <div class="grid grid-cols-3 gap-4">
+                  ${product.images.map((imgUrl, idx) => `
+                    <button type="button" onclick="switchProductImage('${imgUrl}', this)"
+                            class="detail-thumb border ${idx === 0 ? 'border-brand-gold' : 'border-brand-border'} bg-white aspect-[4/3] overflow-hidden focus:outline-none">
+                      <img src="${imgUrl}" alt="${product.name} view ${idx + 1}" onerror="this.src='${ASSETS.fallback}'"
+                           class="w-full h-full object-cover hover:opacity-85 transition-opacity" />
+                    </button>
+                  `).join('')}
+                </div>
+              </div>
+
+              <!-- Right: Product Metadata, Specs & Actions -->
+              <div class="lg:col-span-6 space-y-6">
+                <div>
+                  <span class="inline-block bg-brand-dark text-white font-heading text-[10px] font-semibold uppercase tracking-[0.18em] px-3 py-1.5 border-l-2 border-brand-gold">
+                    ${product.category}
+                  </span>
+                  <h1 class="font-heading text-2xl sm:text-3xl lg:text-4xl font-bold text-brand-charcoal mt-4 leading-tight">
+                    ${product.name}
+                  </h1>
+                  <p class="font-heading text-xs font-semibold uppercase tracking-[0.16em] text-brand-gold mt-2">
+                    Material: ${product.material}
+                  </p>
+                </div>
+
+                <p class="text-sm sm:text-base text-brand-muted leading-relaxed">
+                  ${product.fullDesc}
+                </p>
+
+                <!-- Technical Specifications Table (With Editable Placeholders) -->
+                <div class="bg-white border border-brand-border">
+                  <div class="px-5 py-3.5 bg-brand-secondary border-b border-brand-border flex items-center justify-between">
+                    <h3 class="font-heading text-xs font-bold uppercase tracking-[0.16em] text-brand-charcoal">
+                      Technical Specifications
+                    </h3>
+                    <span class="text-[11px] text-brand-muted">Custom Drawings Accepted</span>
+                  </div>
+                  <div class="divide-y divide-brand-border">
+                    ${product.specs.map(spec => `
+                      <div class="px-5 py-3 grid grid-cols-1 sm:grid-cols-12 gap-1 text-xs sm:text-sm">
+                        <span class="sm:col-span-5 font-medium text-brand-charcoal">${spec.label}</span>
+                        <span class="sm:col-span-7 text-brand-muted">${spec.value}</span>
+                      </div>
+                    `).join('')}
+                  </div>
+                </div>
+
+                <!-- Applications Tags -->
+                <div>
+                  <h4 class="font-heading text-xs font-bold uppercase tracking-[0.16em] text-brand-charcoal mb-3">
+                    Typical Industrial Applications
+                  </h4>
+                  <div class="flex flex-wrap gap-2">
+                    ${product.applications.map(app => `
+                      <span class="bg-white border border-brand-border px-3.5 py-1.5 text-xs text-brand-charcoal">
+                        ${app}
+                      </span>
+                    `).join('')}
+                  </div>
+                </div>
+
+                <!-- Direct Enquiry & WhatsApp Buttons -->
+                <div class="pt-3 flex flex-col sm:flex-row gap-4">
+                  <a href="#product-enquiry-box"
+                     class="flex-1 text-center bg-brand-gold hover:bg-brand-goldHover text-white font-heading text-xs font-semibold uppercase tracking-[0.16em] py-4 px-6 transition-colors">
+                    Request Quote for This Product
+                  </a>
+                  <button type="button" onclick="openWhatsAppPlaceholder('${product.name.replace(/'/g, "\\'")}')"
+                          class="flex-1 inline-flex items-center justify-center gap-2 border border-brand-charcoal text-brand-charcoal hover:bg-brand-charcoal hover:text-white font-heading text-xs font-semibold uppercase tracking-[0.16em] py-4 px-6 transition-colors">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23-1.48 0-2.93-.39-4.19-1.15l-.3-.17-3.12.82.83-3.04-.2-.32a8.188 8.188 0 0 1-1.26-4.38c.01-4.54 3.7-8.24 8.25-8.24"/></svg>
+                    <span>WhatsApp Enquiry</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Inline Product Enquiry Form -->
+            <div id="product-enquiry-box" class="mt-16 bg-white border border-brand-border p-8 sm:p-10">
+              <div class="max-w-3xl">
+                <span class="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-brand-gold">Direct Product RFQ</span>
+                <h3 class="font-heading text-2xl font-bold text-brand-charcoal mt-1">
+                  Enquire About: ${product.name}
+                </h3>
+                <p class="text-xs sm:text-sm text-brand-muted mt-2">
+                  Specify required quantities, material grade preferences, or drawing references below.
+                </p>
+
+                <form data-form-subject="Product Enquiry" onsubmit="handleInlineProductForm(event, '${product.name.replace(/'/g, "\\'")}')" class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label class="block font-heading text-[11px] font-semibold uppercase tracking-wider text-brand-charcoal mb-2">Your Name *</label>
+                    <input type="text" name="name" required placeholder="Full Name" class="w-full bg-brand-bg border border-brand-border focus:border-brand-gold focus:outline-none px-4 py-3 text-sm" />
+                  </div>
+                  <div>
+                    <label class="block font-heading text-[11px] font-semibold uppercase tracking-wider text-brand-charcoal mb-2">Company Name</label>
+                    <input type="text" name="company" placeholder="Company / Organization" class="w-full bg-brand-bg border border-brand-border focus:border-brand-gold focus:outline-none px-4 py-3 text-sm" />
+                  </div>
+                  <div>
+                    <label class="block font-heading text-[11px] font-semibold uppercase tracking-wider text-brand-charcoal mb-2">Email Address *</label>
+                    <input type="email" name="email" required placeholder="name@company.com" class="w-full bg-brand-bg border border-brand-border focus:border-brand-gold focus:outline-none px-4 py-3 text-sm" />
+                  </div>
+                  <div>
+                    <label class="block font-heading text-[11px] font-semibold uppercase tracking-wider text-brand-charcoal mb-2">Phone / WhatsApp *</label>
+                    <input type="tel" name="phone" required placeholder="+[Country Code] [Number]" class="w-full bg-brand-bg border border-brand-border focus:border-brand-gold focus:outline-none px-4 py-3 text-sm" />
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label class="block font-heading text-[11px] font-semibold uppercase tracking-wider text-brand-charcoal mb-2">Requirement Details *</label>
+                    <textarea name="message" rows="3" required class="w-full bg-brand-bg border border-brand-border focus:border-brand-gold focus:outline-none px-4 py-3 text-sm">Interested in ${product.name} (${product.category}). Please share quotation and lead time details.</textarea>
+                  </div>
+                  <div class="sm:col-span-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <button type="submit" class="bg-brand-charcoal hover:bg-brand-gold text-white font-heading text-xs font-semibold uppercase tracking-[0.16em] px-8 py-4 transition-colors">
+                      Submit Product Enquiry
+                    </button>
+                    <span class="text-[11px] text-brand-muted">Your enquiry will be sent securely to our team.</span>
+                  </div>
+                  <div id="inline-product-feedback" class="sm:col-span-2 hidden"></div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Related Products -->
+        <section class="py-16 lg:py-20 bg-brand-secondary">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="font-heading text-2xl sm:text-3xl font-bold text-brand-charcoal mb-10">Related Hardware Components</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+              ${related.map(renderProductCard).join('')}
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    /**
+     * ========================================================================
+     * 12. VIEW 5: MANUFACTURING & INFRASTRUCTURE PAGE (Industrial Documentary)
+     * ========================================================================
+     */
+    function renderInfrastructureView() {
+      const capabilities = [
+        {
+          number: '01',
+          title: 'Bring Us Your Product or Idea',
+          desc: 'Have an existing component, a sample, a sketch, or simply an idea? Share what you need to create or modify, and our team will understand the intended use and requirements.',
+          icon: '<path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="8"/>'
+        },
+        {
+          number: '02',
+          title: 'Measurement & Technical Assessment',
+          desc: 'We can assess customer-provided samples and discuss key dimensions, material preferences, fit, finish, and other specifications needed to define the product.',
+          icon: '<path d="M4 19 19 4M7 4h13v13"/><path d="M4 8v11h11"/>'
+        },
+        {
+          number: '03',
+          title: 'Personalised Product Development',
+          desc: 'Work with us on a product tailored to your requirements. We can discuss design adjustments, custom dimensions, component details, and practical manufacturing considerations.',
+          icon: '<path d="M12 3 4 7v10l8 4 8-4V7l-8-4Z"/><path d="m4 7 8 4 8-4M12 11v10"/>'
+        },
+        {
+          number: '04',
+          title: 'Manufacturing to Agreed Specifications',
+          desc: 'Once the requirements and scope are reviewed and agreed, we can discuss the appropriate manufacturing approach, quantity, finishing, and delivery expectations.',
+          icon: '<path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-7h6v7"/>'
+        }
+      ];
+
+      return `
+        ${renderPageBanner({
+          eyebrow: 'Made Around Your Requirements',
+          title: 'Custom Product Development & R&D',
+          subtitle: 'From a product sample or initial idea to measurements, specifications, and a customised manufacturing solution — let’s explore what we can create together.',
+          bgImage: ''
+        })}
+
+        <!-- INTRODUCTION -->
+        <section class="py-16 lg:py-24 bg-brand-bg border-b border-brand-border">
+          <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal-up">
+            <span class="font-heading text-xs font-semibold uppercase tracking-[0.22em] text-brand-gold">Your Requirement. Our Technical Approach.</span>
+            <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-charcoal mt-4 leading-tight">
+              A Product Made to Match Your Vision.
+            </h2>
+            <p class="mt-6 text-sm sm:text-base text-brand-muted leading-relaxed">
+              Not every requirement fits an off-the-shelf product. If you need a component developed around a specific design, measurement, sample, or application, Madhav Hardware can work with you to understand the requirement and explore a suitable custom solution.
+            </p>
+            <p class="mt-4 text-sm sm:text-base text-brand-muted leading-relaxed">
+              Bring us your existing product, reference sample, drawing, or concept. We’ll discuss the details with you before defining the next steps.
+            </p>
+            <div class="mt-8 flex flex-col sm:flex-row justify-center gap-3">
+              <a href="#rnd-enquiry" class="inline-flex items-center justify-center gap-3 bg-brand-gold hover:bg-brand-goldHover text-white font-heading text-xs font-semibold uppercase tracking-[0.16em] px-8 py-4 transition-colors">
+                Discuss Your Project
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="square" d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <a href="#products" data-route="products" class="inline-flex items-center justify-center border border-brand-border hover:border-brand-gold text-brand-charcoal font-heading text-xs font-semibold uppercase tracking-[0.16em] px-8 py-4 transition-colors">
+                Explore Our Products
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- WHAT WE CAN HELP WITH -->
+        <section class="py-16 lg:py-24 bg-brand-secondary border-b border-brand-border">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-12 reveal-up">
+              <span class="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-brand-gold">A Collaborative Process</span>
+              <h2 class="font-heading text-3xl sm:text-4xl font-bold text-brand-charcoal mt-3">From Your Concept to a Custom Component</h2>
+              <p class="text-sm sm:text-base text-brand-muted mt-4 leading-relaxed">
+                Every project starts with understanding what you need. The scope and feasibility are reviewed with you before any work is confirmed.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+              ${capabilities.map(item => `
+                <article class="bg-white border border-brand-border p-7 reveal-up hover:border-brand-gold transition-colors">
+                  <div class="flex items-center justify-between mb-7">
+                    <span class="font-heading text-3xl font-bold text-brand-gold">${item.number}</span>
+                    <div class="w-11 h-11 border border-brand-gold/40 flex items-center justify-center text-brand-gold">
+                      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">${item.icon}</svg>
+                    </div>
+                  </div>
+                  <h3 class="font-heading text-lg font-bold text-brand-charcoal">${item.title}</h3>
+                  <p class="text-sm text-brand-muted leading-relaxed mt-3">${item.desc}</p>
+                </article>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+
+        <!-- CUSTOMER INPUTS -->
+        <section class="py-16 lg:py-24 bg-brand-bg border-b border-brand-border">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+              <div class="reveal-up">
+                <span class="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-brand-gold">Start With What You Have</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-bold text-brand-charcoal mt-3 leading-tight">You Don’t Need a Finished Drawing to Start a Conversation.</h2>
+                <p class="text-sm sm:text-base text-brand-muted mt-5 leading-relaxed">
+                  You can approach us with the information or reference material you already have. We’ll discuss what else may be needed to understand the project.
+                </p>
+                <ul class="mt-7 space-y-4 text-sm text-brand-charcoal">
+                  <li class="flex items-start gap-3"><span class="text-brand-gold font-bold">01</span><span><strong>Existing product or sample</strong> — a physical reference you want assessed or recreated.</span></li>
+                  <li class="flex items-start gap-3"><span class="text-brand-gold font-bold">02</span><span><strong>Measurements or drawings</strong> — dimensions, sketches, CAD files, or technical specifications, if available.</span></li>
+                  <li class="flex items-start gap-3"><span class="text-brand-gold font-bold">03</span><span><strong>Custom requirements</strong> — preferred material, intended application, finish, quantity, or changes you have in mind.</span></li>
+                  <li class="flex items-start gap-3"><span class="text-brand-gold font-bold">04</span><span><strong>A product idea</strong> — tell us what you are trying to achieve, even if the concept is still taking shape.</span></li>
+                </ul>
+              </div>
+              <div class="grid grid-cols-2 gap-4 reveal-up">
+                <div class="col-span-2 img-zoom-wrap border border-brand-border overflow-hidden">
+                  <img src="assets/embedded-52.webp" alt="Madhav Hardware worker finishing a metal component by hand" loading="lazy" class="w-full aspect-[16/9] object-cover"/>
+                </div>
+                <div class="img-zoom-wrap border border-brand-border overflow-hidden">
+                  <img src="assets/embedded-53.webp" alt="Madhav Hardware workshop team carrying out metal component grinding and finishing" loading="lazy" class="w-full aspect-[4/3] object-cover"/>
+                </div>
+                <div class="img-zoom-wrap border border-brand-border overflow-hidden">
+                  <img src="assets/embedded-54.webp" alt="Madhav Hardware worker inspecting and handling finished metal components" loading="lazy" class="w-full aspect-[4/3] object-cover"/>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- HOW IT WORKS -->
+        <section class="py-16 lg:py-24 bg-brand-secondary border-b border-brand-border">
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 reveal-up">
+              <span class="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-brand-gold">The Next Steps</span>
+              <h2 class="font-heading text-3xl sm:text-4xl font-bold text-brand-charcoal mt-3">A Clear, Collaborative Journey</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div class="bg-white border border-brand-border p-7">
+                <span class="text-brand-gold font-heading text-xs font-bold uppercase tracking-widest">Step 01</span>
+                <h3 class="font-heading text-lg font-bold text-brand-charcoal mt-3">Share Your Requirement</h3>
+                <p class="text-sm text-brand-muted mt-3 leading-relaxed">Tell us about the product, application, sample, or custom change you have in mind.</p>
+              </div>
+              <div class="bg-white border border-brand-border p-7">
+                <span class="text-brand-gold font-heading text-xs font-bold uppercase tracking-widest">Step 02</span>
+                <h3 class="font-heading text-lg font-bold text-brand-charcoal mt-3">Review &amp; Discuss</h3>
+                <p class="text-sm text-brand-muted mt-3 leading-relaxed">We discuss measurements, material, specifications, feasibility, and the information needed to define the work.</p>
+              </div>
+              <div class="bg-white border border-brand-border p-7">
+                <span class="text-brand-gold font-heading text-xs font-bold uppercase tracking-widest">Step 03</span>
+                <h3 class="font-heading text-lg font-bold text-brand-charcoal mt-3">Agree on the Scope</h3>
+                <p class="text-sm text-brand-muted mt-3 leading-relaxed">After reviewing the requirement, we can outline the proposed approach, quotation, and next steps for your approval.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- CUSTOM R&D ENQUIRY FORM -->
+        <section id="rnd-enquiry" class="py-16 lg:py-24 bg-brand-bg">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+              <div class="lg:col-span-5 reveal-up">
+                <span class="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-brand-gold">Tell Us What You Have in Mind</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-bold text-brand-charcoal mt-3">Let’s Discuss Your Custom Project.</h2>
+                <p class="text-sm sm:text-base text-brand-muted mt-5 leading-relaxed">
+                  Share a few details below. Whether you have a sample to measure, a product to customise, or an idea to develop, our team can review your enquiry and discuss the next step.
+                </p>
+                <div class="mt-8 border-l-2 border-brand-gold pl-5 py-1">
+                  <p class="font-heading text-sm font-semibold text-brand-charcoal">Helpful information to include</p>
+                  <p class="text-sm text-brand-muted mt-2 leading-relaxed">Product name or purpose, approximate dimensions, preferred material, quantity, and any changes you would like to make.</p>
+                </div>
+              </div>
+
+              <div class="lg:col-span-7 bg-white border border-brand-border p-7 sm:p-10 reveal-up">
+                <span class="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-brand-gold">Custom R&amp;D / Product Enquiry</span>
+                <h3 class="font-heading text-2xl font-bold text-brand-charcoal mt-2">Send Your Requirements</h3>
+                <p class="text-sm text-brand-muted mt-2">Fields marked with * are required. You can share drawings or reference files with our team separately after the initial enquiry.</p>
+
+                <form id="main-contact-form" data-form-subject="Custom R&amp;D Enquiry — Madhav Hardware" onsubmit="handleMainContactSubmit(event)" class="mt-8 space-y-5" novalidate>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div>
+                      <label for="contact-name" class="block font-heading text-[11px] font-semibold uppercase tracking-wider text-brand-charcoal mb-2">Name *</label>
+                      <input id="contact-name" name="name" type="text" required placeholder="Your Full Name" class="w-full bg-brand-bg border border-brand-border focus:border-brand-gold focus:outline-none px-4 py-3 text-sm" />
+                    </div>
+                    <div>
+                      <label for="contact-company" class="block font-heading text-[11px] font-semibold uppercase tracking-wider text-brand-charcoal mb-2">Company Name</label>
+                      <input id="contact-company" name="company" type="text" placeholder="Company / Organization Name" class="w-full bg-brand-bg border border-brand-border focus:border-brand-gold focus:outline-none px-4 py-3 text-sm" />
+                    </div>
+                  </div>
+
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div>
+                      <label for="contact-email" class="block font-heading text-[11px] font-semibold uppercase tracking-wider text-brand-charcoal mb-2">Email *</label>
+                      <input id="contact-email" name="email" type="email" required placeholder="name@company.com" class="w-full bg-brand-bg border border-brand-border focus:border-brand-gold focus:outline-none px-4 py-3 text-sm" />
+                    </div>
+                    <div>
+                      <label for="contact-phone" class="block font-heading text-[11px] font-semibold uppercase tracking-wider text-brand-charcoal mb-2">Phone Number *</label>
+                      <input id="contact-phone" name="phone" type="tel" required placeholder="+[Country Code] [Phone Number]" class="w-full bg-brand-bg border border-brand-border focus:border-brand-gold focus:outline-none px-4 py-3 text-sm" />
+                    </div>
+                  </div>
+
+                  <div>
+                    <label for="contact-interest" class="block font-heading text-[11px] font-semibold uppercase tracking-wider text-brand-charcoal mb-2">Product / Service Interest *</label>
+                    <select id="contact-interest" name="interest" required class="w-full bg-brand-bg border border-brand-border focus:border-brand-gold focus:outline-none px-4 py-3 text-sm text-brand-charcoal">
+                      <option value="">Select a Product Category or Service</option>
+                      ${PRODUCT_CATEGORIES.map(cat => `<option value="${cat.name}">${cat.name}</option>`).join('')}
+                      <option value="Custom Product Development & R&D" selected>Custom Product Development &amp; R&amp;D</option>
+                      <option value="Sample Measurement & Assessment">Sample Measurement &amp; Assessment</option>
+                      <option value="Custom OEM Manufacturing">Custom OEM Manufacturing (To Drawing)</option>
+                    </select>
+                  </div>
+
+                  <div>
+                    <label for="contact-message" class="block font-heading text-[11px] font-semibold uppercase tracking-wider text-brand-charcoal mb-2">Tell Us About Your Requirement *</label>
+                    <textarea id="contact-message" name="message" rows="5" required placeholder="Describe the product or idea, measurements, material, intended use, quantity, or any custom changes you need..." class="w-full bg-brand-bg border border-brand-border focus:border-brand-gold focus:outline-none px-4 py-3 text-sm"></textarea>
+                  </div>
+
+                  <div class="bg-brand-secondary border-l-2 border-brand-gold p-4 text-xs text-brand-muted leading-relaxed">
+                    <strong class="text-brand-charcoal font-heading uppercase tracking-wider">Next Step:</strong> Our team will review your requirements and get back to you by email or phone.
+                  </div>
+
+                  <button type="submit" class="w-full sm:w-auto bg-brand-gold hover:bg-brand-goldHover text-white font-heading text-xs font-semibold uppercase tracking-[0.18em] px-10 py-4 transition-colors">Submit Enquiry</button>
+                  <div id="main-contact-feedback" class="hidden"></div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    /**
+     * ========================================================================
+     * 13. VIEW 6: GALLERY PAGE (Category Filters + Masonry + Lightbox)
+     * ========================================================================
+     */
+    function renderGalleryView() {
+      AppState.lightboxItems = GALLERY_ITEMS;
+      return `
+        <section class="gallery-showcase pt-32 pb-20 lg:pt-40 lg:pb-28">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="gallery-heading flex items-end justify-between gap-6 mb-10 lg:mb-14">
+              <div>
+                <span class="gallery-kicker">MADHAV HARDWARE</span>
+                <h1 class="gallery-title">Gallery<span>.</span></h1>
+              </div>
+              <div class="gallery-heading-rule hidden sm:block"></div>
+            </div>
+            <div class="gallery-editorial-grid">
+              ${GALLERY_ITEMS.map((item, idx) => `
+                <article class="gallery-editorial-card group">
+                  <button type="button" onclick="openLightbox(${idx}, 'filtered')" class="gallery-photo-button" aria-label="View ${item.title} photographs">
+                    <div class="gallery-photo-wrap">
+                      <img src="${item.image}" alt="${item.title}" loading="lazy" onerror="this.src='${ASSETS.fallback}'" />
+                      <span class="gallery-view-mark" aria-hidden="true">↗</span>
+                      <span class="gallery-photo-index">${String(idx+1).padStart(2,'0')}</span>
+                    </div>
+                  </button>
+                  <div class="gallery-card-copy">
+                    <h2>${item.title}</h2>
+                    <p>${item.caption}</p>
+                  </div>
+                </article>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+        ${renderStrongCtaSection()}
+      `;
+    }
+
+    /**
+     * ========================================================================
+     * 16. VIEW 9: QUALITY ASSURANCE PAGE (Zero Fake ISO/Certificates)
+     * ========================================================================
+     */
+    function renderQualityView() {
+      const pillars = [
+        {
+          code: 'QA — 01',
+          title: 'Raw Material Selection & Verification',
+          desc: 'We verify incoming ferrous and non-ferrous grades against customer specifications before casting, forming, or machining commences.'
+        },
+        {
+          code: 'QA — 02',
+          title: 'In-Process Dimensional Inspection',
+          desc: 'Critical dimensions, bore concentricity, thread profiles, and sheet metal bend angles are monitored throughout production runs.'
+        },
+        {
+          code: 'QA — 03',
+          title: 'Surface & Finish Integrity',
+          desc: 'Every component is inspected for casting soundness, clean edges, uniform plating/coating thickness, and visual consistency.'
+        },
+        {
+          code: 'QA — 04',
+          title: 'Batch Traceability & Export Packaging',
+          desc: 'Components are systematically segregated by batch, protected against transit corrosion, and packed in sturdy export-ready cartons or crates.'
+        }
+      ];
+
+      return `
+        ${renderPageBanner({
+          eyebrow: 'Quality Assurance',
+          title: "Quality Is Not an Option. It's Our Standard.",
+          subtitle: 'Disciplined material verification, dimensional inspection, and batch accountability across every hardware component we manufacture.',
+          bgImage: ASSETS.qualityCollage
+        })}
+
+        <section class="py-20 bg-brand-bg border-b border-brand-border">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-20">
+              <div class="lg:col-span-6 space-y-5 reveal-up">
+                <span class="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-brand-gold">Our Quality Ethos</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-bold text-brand-charcoal leading-tight">
+                  Precision Built Into Every Step of Manufacturing.
+                </h2>
+                <p class="text-sm sm:text-base text-brand-muted leading-relaxed">
+                  For industrial OEMs, architectural hardware brands, and international importers, component reliability directly impacts assembly efficiency and end-product safety. At Madhav Hardware, quality assurance is embedded in daily shop-floor discipline rather than treated as an afterthought.
+                </p>
+                <div class="bg-white border border-brand-border p-5">
+                  <p class="font-heading text-xs font-semibold uppercase tracking-wider text-brand-charcoal">
+                    Certifications &amp; Testing Documentation Note:
+                  </p>
+                  <p class="text-xs text-brand-muted mt-1.5">
+                    [Editable Quality Documentation Placeholder — Material Test Reports (MTR) and Dimensional Inspection Sheets provided upon client request.]
+                  </p>
+                </div>
+              </div>
+              <div class="lg:col-span-6 reveal-up">
+                <div class="img-zoom-wrap border border-brand-border">
+                  <img src="${ASSETS.qualityCollage}" alt="Madhav Hardware factory operations and quality inspection collage" loading="lazy" onerror="this.src='${ASSETS.fallback}'"
+                       class="w-full aspect-[4/3] object-cover" />
+                </div>
+              </div>
+            </div>
+
+            <!-- 4 Quality Pillars Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+              ${pillars.map(p => `
+                <div class="bg-white border border-brand-border p-8 hover:border-brand-gold transition-colors reveal-up">
+                  <span class="font-heading text-xs font-bold uppercase tracking-[0.2em] text-brand-gold">${p.code}</span>
+                  <h3 class="font-heading text-xl font-bold text-brand-charcoal mt-3">${p.title}</h3>
+                  <p class="mt-3 text-sm text-brand-muted leading-relaxed">${p.desc}</p>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+
+        ${renderStrongCtaSection()}
+      `;
+    }
+
+    /**
+     * ========================================================================
+     * 17. VIEW 10: CONTACT US PAGE (Form + Validation + Honest Frontend Notice)
+     * ========================================================================
+     */
+    function renderContactView() {
+      const preselected = AppState.prefilledInterest || '';
+
+      return `
+        ${renderPageBanner({
+          eyebrow: 'Connect With Us',
+          title: 'Contact Madhav Hardware',
+          subtitle: 'Share your product specifications, technical drawings, or export enquiries with our team.',
+          bgImage: ASSETS.heroMachining
+        })}
+
+        <section class="py-16 lg:py-24 bg-brand-bg">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+
+              <!-- Left: Contact & RFQ Form -->
+              <div class="lg:col-span-7 bg-white border border-brand-border p-8 sm:p-10">
+                <span class="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-brand-gold">Request a Quote / Enquiry</span>
+                <h2 class="font-heading text-2xl sm:text-3xl font-bold text-brand-charcoal mt-2">
+                  Send Us Your Requirements
+                </h2>
+                <p class="text-sm text-brand-muted mt-2">
+                  Complete the form below and specify your product category or custom component needs.
+                </p>
+
+                <form id="main-contact-form" data-form-subject="Website Contact Enquiry — Madhav Hardware" onsubmit="handleMainContactSubmit(event)" class="mt-8 space-y-5" novalidate>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div>
+                      <label for="contact-name" class="block font-heading text-[11px] font-semibold uppercase tracking-wider text-brand-charcoal mb-2">
+                        Name *
+                      </label>
+                      <input id="contact-name" name="name" type="text" required placeholder="Your Full Name"
+                             class="w-full bg-brand-bg border border-brand-border focus:border-brand-gold focus:outline-none px-4 py-3 text-sm" />
+                    </div>
+                    <div>
+                      <label for="contact-company" class="block font-heading text-[11px] font-semibold uppercase tracking-wider text-brand-charcoal mb-2">
+                        Company Name
+                      </label>
+                      <input id="contact-company" name="company" type="text" placeholder="Company / Organization Name"
+                             class="w-full bg-brand-bg border border-brand-border focus:border-brand-gold focus:outline-none px-4 py-3 text-sm" />
+                    </div>
+                  </div>
+
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div>
+                      <label for="contact-email" class="block font-heading text-[11px] font-semibold uppercase tracking-wider text-brand-charcoal mb-2">
+                        Email *
+                      </label>
+                      <input id="contact-email" name="email" type="email" required placeholder="name@company.com"
+                             class="w-full bg-brand-bg border border-brand-border focus:border-brand-gold focus:outline-none px-4 py-3 text-sm" />
+                    </div>
+                    <div>
+                      <label for="contact-phone" class="block font-heading text-[11px] font-semibold uppercase tracking-wider text-brand-charcoal mb-2">
+                        Phone Number *
+                      </label>
+                      <input id="contact-phone" name="phone" type="tel" required placeholder="+[Country Code] [Phone Number]"
+                             class="w-full bg-brand-bg border border-brand-border focus:border-brand-gold focus:outline-none px-4 py-3 text-sm" />
+                    </div>
+                  </div>
+
+                  <div>
+                    <label for="contact-interest" class="block font-heading text-[11px] font-semibold uppercase tracking-wider text-brand-charcoal mb-2">
+                      Product / Service Interest *
+                    </label>
+                    <select id="contact-interest" name="interest" required
+                            class="w-full bg-brand-bg border border-brand-border focus:border-brand-gold focus:outline-none px-4 py-3 text-sm text-brand-charcoal">
+                      <option value="">Select a Product Category or Service</option>
+                      ${PRODUCT_CATEGORIES.map(cat => `
+                        <option value="${cat.name}" ${preselected.includes(cat.filterKey) ? 'selected' : ''}>${cat.name}</option>
+                      `).join('')}
+                      <option value="Custom OEM Manufacturing">Custom OEM Manufacturing (To Drawing)</option>
+                      <option value="Export & Bulk Distribution">Export &amp; Bulk Distribution Partnership</option>
+                    </select>
+                  </div>
+
+                  <div>
+                    <label for="contact-message" class="block font-heading text-[11px] font-semibold uppercase tracking-wider text-brand-charcoal mb-2">
+                      Message &amp; Specifications *
+                    </label>
+                    <textarea id="contact-message" name="message" rows="5" required
+                              placeholder="Describe your required hardware components, material grade, estimated quantity, or delivery destination..."
+                              class="w-full bg-brand-bg border border-brand-border focus:border-brand-gold focus:outline-none px-4 py-3 text-sm">${preselected ? `Enquiry regarding: ${preselected}\n` : ''}</textarea>
+                  </div>
+
+                  <div class="bg-brand-secondary border-l-2 border-brand-gold p-4 text-xs text-brand-muted leading-relaxed">
+                    <strong class="text-brand-charcoal font-heading uppercase tracking-wider">What happens next:</strong> Your enquiry will be delivered to our Madhav Hardware team. We will contact you using the details provided.
+                  </div>
+
+                  <button type="submit"
+                          class="w-full sm:w-auto bg-brand-gold hover:bg-brand-goldHover text-white font-heading text-xs font-semibold uppercase tracking-[0.18em] px-10 py-4 transition-colors">
+                    Submit Enquiry
+                  </button>
+
+                  <div id="main-contact-feedback" class="hidden"></div>
+                </form>
+              </div>
+
+              <!-- Right: Editable Factory Contact Placeholders & Map -->
+              <div class="lg:col-span-5 space-y-6">
+                <div class="bg-brand-dark text-white p-8 border border-white/10 space-y-6">
+                  <div>
+                    <span class="font-heading text-xs font-semibold uppercase tracking-[0.2em] text-brand-gold">Direct Contact Details</span>
+                    <h3 class="font-heading text-xl font-bold mt-2">Corporate &amp; Manufacturing Office</h3>
+                  </div>
+
+                  <div class="space-y-5 text-sm text-neutral-300">
+                    <div class="flex items-start gap-3.5">
+                      <svg class="w-5 h-5 text-brand-gold flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                        <path stroke-linecap="square" d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z" />
+                        <circle cx="12" cy="10" r="2.5" />
+                      </svg>
+                      <div>
+                        <span class="block font-heading text-[11px] uppercase tracking-wider text-white">Factory &amp; Office Address</span>
+                        <span class="block mt-1">Opposite Krishna International School, Gular Road, Aligarh, Uttar Pradesh, India</span>
+                      </div>
+                    </div>
+
+                    <div class="flex items-start gap-3.5">
+                      <svg class="w-5 h-5 text-brand-gold flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                        <path stroke-linecap="square" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                      </svg>
+                      <div>
+                        <span class="block font-heading text-[11px] uppercase tracking-wider text-white">Phone / Export Desk</span>
+                        <a href="tel:+918077271963" class="block mt-1 hover:text-brand-gold transition-colors">+91 8077271963</a>
+                      </div>
+                    </div>
+
+                    <div class="flex items-start gap-3.5">
+                      <svg class="w-5 h-5 text-brand-gold flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                        <rect x="2" y="4" width="20" height="16" stroke-linecap="square" />
+                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                      </svg>
+                      <div>
+                        <span class="block font-heading text-[11px] uppercase tracking-wider text-white">Email Enquiries</span>
+                        <a href="mailto:info@madhavhardware.online" class="block mt-1 hover:text-brand-gold transition-colors">info@madhavhardware.online</a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="pt-4 border-t border-white/15">
+                    <button type="button" onclick="openWhatsAppPlaceholder('General Hardware & Export Enquiry')"
+                            class="w-full inline-flex items-center justify-center gap-2.5 bg-brand-gold hover:bg-brand-goldHover text-white font-heading text-xs font-semibold uppercase tracking-[0.16em] py-3.5 px-5 transition-colors">
+                      <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23-1.48 0-2.93-.39-4.19-1.15l-.3-.17-3.12.82.83-3.04-.2-.32a8.188 8.188 0 0 1-1.26-4.38c.01-4.54 3.7-8.24 8.25-8.24"/></svg>
+                      <span>Chat via WhatsApp (+91 8077271963)</span>
+                    </button>
+                  </div>
+                </div>
+
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    /**
+     * ========================================================================
+     * 18. INTERACTIVE CONTROLLERS (Filters, Lightbox, Forms, Scroll Reveal)
+     * ========================================================================
+     */
+    function setProductFilter(category) {
+      // Clicking the active material again clears the filter without an "All" button.
+      AppState.productFilter = AppState.productFilter === category ? 'All' : category;
+      renderApp(false);
+    }
+
+    function resetProductFilters() {
+      AppState.productFilter = 'All';
+      AppState.productSearch = '';
+      renderApp(false);
+    }
+
+    function setGalleryFilter(category) {
+      AppState.galleryFilter = category;
+      renderApp(false);
+    }
+
+
+    function enquireForProduct(category, productName) {
+      AppState.prefilledInterest = `${category} — ${productName}`;
+      navigateTo('contact');
+    }
+
+    function switchProductImage(imgUrl, btnEl) {
+      const mainImg = document.getElementById('detail-main-img');
+      if (mainImg) mainImg.src = imgUrl;
+      document.querySelectorAll('.detail-thumb').forEach(el => {
+        el.classList.remove('border-brand-gold');
+        el.classList.add('border-brand-border');
+      });
+      if (btnEl) {
+        btnEl.classList.remove('border-brand-border');
+        btnEl.classList.add('border-brand-gold');
+      }
+    }
+
+    function openWhatsAppPlaceholder(subject) {
+      const message = subject
+        ? `Hello Madhav Hardware, I would like to enquire about: ${subject}.`
+        : 'Hello Madhav Hardware, I would like to make an enquiry.';
+      const whatsappUrl = `https://wa.me/918077271963?text=${encodeURIComponent(message)}`;
+      window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+    }
+
+    const WEB3FORMS_ACCESS_KEY = '9c309096-faeb-4830-9910-2a5ee6fe7941';
+
+    async function sendMadhavEnquiry(form, subject) {
+      const feedback = form.querySelector('[id$="-feedback"]') || form.querySelector('.form-feedback');
+      const submitButton = form.querySelector('button[type="submit"]');
+
+      if (!form.reportValidity()) return;
+
+      const formData = new FormData(form);
+      formData.set('access_key', WEB3FORMS_ACCESS_KEY);
+      formData.set('subject', subject || 'New Enquiry — Madhav Hardware');
+      formData.set('from_name', 'Madhav Hardware Website');
+
+      // Keep a clear, accessible status message inside the submitted form.
+      if (feedback) {
+        feedback.className = 'bg-brand-secondary border-l-4 border-brand-gold p-4 text-xs sm:text-sm text-brand-charcoal';
+        feedback.setAttribute('role', 'status');
+        feedback.textContent = 'Sending your enquiry securely…';
+      }
+      if (submitButton) {
+        submitButton.disabled = true;
+        submitButton.dataset.originalText = submitButton.textContent.trim();
+        submitButton.textContent = 'Sending…';
+        submitButton.classList.add('opacity-70', 'cursor-not-allowed');
+      }
+
+      try {
+        const response = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          body: formData
+        });
+        const result = await response.json();
+
+        if (!response.ok || !result.success) {
+          throw new Error(result.message || 'Your enquiry could not be sent. Please try again.');
+        }
+
+        if (feedback) {
+          feedback.className = 'bg-green-50 border-l-4 border-green-600 p-4 text-xs sm:text-sm text-green-900';
+          feedback.setAttribute('role', 'status');
+          feedback.textContent = 'Thank you! Your enquiry has been sent successfully. Our team will get back to you shortly.';
+        }
+        form.reset();
+        if (form.id === 'main-contact-form' && typeof AppState !== 'undefined') {
+          AppState.prefilledInterest = '';
+        }
+      } catch (error) {
+        if (feedback) {
+          feedback.className = 'bg-red-50 border-l-4 border-red-600 p-4 text-xs sm:text-sm text-red-900';
+          feedback.setAttribute('role', 'alert');
+          feedback.textContent = error.message || 'Something went wrong. Please try again or contact us on WhatsApp.';
+        }
+      } finally {
+        if (submitButton) {
+          submitButton.disabled = false;
+          submitButton.textContent = submitButton.dataset.originalText || 'Submit Enquiry';
+          submitButton.classList.remove('opacity-70', 'cursor-not-allowed');
+        }
+      }
+    }
+
+    function handleInlineProductForm(event, productName) {
+      event.preventDefault();
+      sendMadhavEnquiry(event.currentTarget, `Product Enquiry — ${productName}`);
+    }
+
+    function handleMainContactSubmit(event) {
+      event.preventDefault();
+      const form = event.currentTarget;
+      const subject = form.dataset.formSubject || 'New Website Enquiry — Madhav Hardware';
+      sendMadhavEnquiry(form, subject);
+    }
+
+    /**
+     * Lightbox Controls
+     */
+    function openLightbox(index, mode) {
+      if (mode === 'preview') {
+        AppState.lightboxItems = GALLERY_ITEMS.slice(0, 6);
+      }
+      AppState.lightboxIndex = index;
+      updateLightboxUI();
+      const modal = document.getElementById('lightbox-modal');
+      modal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      const modal = document.getElementById('lightbox-modal');
+      modal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    function updateLightboxUI() {
+      const items = AppState.lightboxItems;
+      if (!items || !items.length) return;
+      const current = items[AppState.lightboxIndex];
+      document.getElementById('lightbox-img').src = current.image;
+      document.getElementById('lightbox-img').alt = current.title;
+      document.getElementById('lightbox-category').textContent = current.category;
+      document.getElementById('lightbox-title').textContent = current.title;
+      document.getElementById('lightbox-counter').textContent = `${AppState.lightboxIndex + 1} / ${items.length}`;
+    }
+
+    function stepLightbox(delta) {
+      const len = AppState.lightboxItems.length;
+      AppState.lightboxIndex = (AppState.lightboxIndex + delta + len) % len;
+      updateLightboxUI();
+    }
+
+    /**
+     * Scroll-Triggered Fade-In Observer
+     */
+    function initScrollReveal() {
+      const elements = document.querySelectorAll('.reveal-up');
+      if (!('IntersectionObserver' in window)) {
+        elements.forEach(el => el.classList.add('is-visible'));
+        return;
+      }
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
+
+      elements.forEach(el => observer.observe(el));
+    }
+
+    /**
+     * Attach Live Search Input Listeners after DOM render
+     */
+    function bindDynamicInputs() {
+      const productSearchEl = document.getElementById('product-search-input');
+      if (productSearchEl) {
+        productSearchEl.addEventListener('input', e => {
+          AppState.productSearch = e.target.value;
+          const cursorPos = e.target.selectionStart;
+          renderApp(false);
+          const refreshed = document.getElementById('product-search-input');
+          if (refreshed) {
+            refreshed.focus();
+            refreshed.setSelectionRange(cursorPos, cursorPos);
+          }
+        });
+      }
+
+    }
+
+    /**
+     * Master View Renderer
+     */
+    function renderApp(scrollToTop = true) {
+      const root = document.getElementById('app-root');
+      if (!root) return;
+
+      let html = '';
+      switch (AppState.route) {
+        case 'about':
+          html = renderAboutView();
+          break;
+        case 'products':
+          html = renderProductsView();
+          break;
+        case 'product-details':
+          html = renderProductDetailsView();
+          break;
+        case 'infrastructure':
+          html = renderInfrastructureView();
+          break;
+        case 'gallery':
+          html = renderGalleryView();
+          break;
+        case 'quality':
+          html = renderQualityView();
+          break;
+        case 'contact':
+          html = renderContactView();
+          break;
+        case 'home':
+        default:
+          html = renderHomeView();
+          break;
+      }
+
+      root.innerHTML = html;
+
+      // On phones, skip the decorative background video to reduce bandwidth,
+      // decoding work, heat and battery use. The dark hero background remains.
+      if (AppState.route === 'home' && window.matchMedia('(max-width: 767px)').matches) {
+        const heroVideo = root.querySelector('.hero-background-video');
+        if (heroVideo) {
+          heroVideo.pause();
+          heroVideo.removeAttribute('autoplay');
+          heroVideo.preload = 'none';
+        }
+      }
+
+      if (scrollToTop) {
+        window.scrollTo({ top: 0, behavior: 'instant' });
+      }
+
+      updateHeaderAppearance();
+      updateActiveNav();
+      bindDynamicInputs();
+      initScrollReveal();
+
+      if (AppState.route === 'home') {
+        startHeroLogoShineLoop();
+      } else if (heroLogoAnimFrameId) {
+        cancelAnimationFrame(heroLogoAnimFrameId);
+        heroLogoAnimFrameId = null;
+      }
+    }
+
+    /**
+     * Handle Hash Route Changes
+     */
+    function handleRouteChange() {
+      const { route, params } = parseHash();
+      AppState.route = route;
+      AppState.params = params;
+
+      if (route === 'products' && params.category) {
+        AppState.productFilter = params.category;
+      }
+
+      // Close mobile drawer if open
+      const drawer = document.getElementById('mobile-menu-drawer');
+      const openIcon = document.getElementById('hamburger-icon');
+      const closeIcon = document.getElementById('close-menu-icon');
+      if (drawer && !drawer.classList.contains('hidden')) {
+        drawer.classList.add('hidden');
+        openIcon.classList.remove('hidden');
+        closeIcon.classList.add('hidden');
+      }
+
+      renderApp(true);
+    }
+
+    /**
+     * ========================================================================
+     * 19. GLOBAL EVENT LISTENERS & INITIALIZATION
+     * ========================================================================
+     */
+    document.addEventListener('DOMContentLoaded', () => {
+      // Set dynamic copyright year
+      const yearEl = document.getElementById('copyright-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      // Mobile menu toggle
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileDrawer = document.getElementById('mobile-menu-drawer');
+      const openIcon = document.getElementById('hamburger-icon');
+      const closeIcon = document.getElementById('close-menu-icon');
+
+      if (mobileBtn && mobileDrawer) {
+        mobileBtn.addEventListener('click', () => {
+          const isHidden = mobileDrawer.classList.toggle('hidden');
+          mobileBtn.setAttribute('aria-expanded', String(!isHidden));
+          openIcon.classList.toggle('hidden', !isHidden);
+          closeIcon.classList.toggle('hidden', isHidden);
+        });
+      }
+
+      // Lightbox controls
+      document.getElementById('lightbox-close').addEventListener('click', closeLightbox);
+      document.getElementById('lightbox-prev').addEventListener('click', () => stepLightbox(-1));
+      document.getElementById('lightbox-next').addEventListener('click', () => stepLightbox(1));
+      document.getElementById('lightbox-modal').addEventListener('click', e => {
+        if (e.target.id === 'lightbox-modal') closeLightbox();
+      });
+
+      document.addEventListener('keydown', e => {
+        const modal = document.getElementById('lightbox-modal');
+        if (modal && !modal.classList.contains('hidden')) {
+          if (e.key === 'Escape') closeLightbox();
+          if (e.key === 'ArrowLeft') stepLightbox(-1);
+          if (e.key === 'ArrowRight') stepLightbox(1);
+        }
+      });
+
+      // Scroll listener for sticky header & back-to-top button
+      const backToTopBtn = document.getElementById('back-to-top');
+      let scrollTickPending = false;
+      window.addEventListener('scroll', () => {
+        if (scrollTickPending) return;
+        scrollTickPending = true;
+        requestAnimationFrame(() => {
+          updateHeaderAppearance();
+          if (backToTopBtn) {
+            backToTopBtn.classList.toggle('opacity-0', window.scrollY <= 450);
+            backToTopBtn.classList.toggle('pointer-events-none', window.scrollY <= 450);
+          }
+          scrollTickPending = false;
+        });
+      }, { passive: true });
+
+      if (backToTopBtn) {
+        backToTopBtn.addEventListener('click', () => {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+
+      // Pause decorative canvas work in background tabs to save battery.
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden && heroLogoAnimFrameId) {
+          cancelAnimationFrame(heroLogoAnimFrameId);
+          heroLogoAnimFrameId = null;
+        } else if (!document.hidden && AppState.route === 'home') {
+          startHeroLogoShineLoop();
+        }
+      });
+
+      // Initialize router
+      window.addEventListener('hashchange', handleRouteChange);
+      handleRouteChange();
+    });
+  </script>
+</body>
+</html>
